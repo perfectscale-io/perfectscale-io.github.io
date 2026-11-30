@@ -214,6 +214,22 @@ spec:
                               description: >-
                                 Default true: pods without an owner are evicted and deleted for good, since nothing
                                 recreates them. false skips a node that runs one.
+                            labelSelectors:
+                              type: array
+                              description: >-
+                                Merged with the top-level operational.labelSelectors (a union across cluster and
+                                group). Gates binpacking for a node group with no CR of its own: cluster-level
+                                automationMode=Enabled alone is not enough if the group's labels are rejected.
+                              items:
+                                type: object
+                                x-kubernetes-preserve-unknown-fields: true
+                                properties:
+                                  key:
+                                    type: string
+                                  value:
+                                    type: string
+                                  allowAutomation:
+                                    type: boolean
                         karpenter:
                           type: object
                           x-kubernetes-preserve-unknown-fields: true

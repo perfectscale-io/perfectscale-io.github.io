@@ -16,6 +16,12 @@ spec:
       operational:
         automationMode: DryRun
         evictBarePods: true
+        # Without a NodeGroupAutomationConfig per group, this enables binpacking cluster-wide for every node group
+        # whose node labels pass both this selector and the top-level operational.labelSelectors (merged, union).
+        labelSelectors:
+          - key: environment
+            value: production
+            allowAutomation: true
       safety:
         allowHostPath: false
         allowRunningJobs: false

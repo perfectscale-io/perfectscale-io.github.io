@@ -55,6 +55,11 @@ rules:
   - apiGroups: [ "karpenter.sh" ]
     resources: [ "nodepools" ]
     verbs: [ "get", "list", "watch", "patch" ]
+  {{- else }}
+  # Read-only: binpacking reads a Karpenter NodePool's labels to scope its groups.
+  - apiGroups: [ "karpenter.sh" ]
+    resources: [ "nodepools" ]
+    verbs: [ "get", "list", "watch" ]
   {{- end }}
   {{- if .Values.binpacking.drain.enabled }}
   - apiGroups: [ "" ]

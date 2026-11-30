@@ -80,6 +80,12 @@ spec:
                           properties:
                             enabled:
                               type: boolean
+                        nativeSidecars:
+                          type: object
+                          x-kubernetes-preserve-unknown-fields: true
+                          properties:
+                            enabled:
+                              type: boolean
                         splitInitRuntimeRecommendations:
                           type: object
                           x-kubernetes-preserve-unknown-fields: true
@@ -374,6 +380,12 @@ spec:
                                   - decreaseOnly
                                   - full
                               injectedSidecars:
+                                type: object
+                                x-kubernetes-preserve-unknown-fields: true
+                                properties:
+                                  enabled:
+                                    type: boolean
+                              nativeSidecars:
                                 type: object
                                 x-kubernetes-preserve-unknown-fields: true
                                 properties:
