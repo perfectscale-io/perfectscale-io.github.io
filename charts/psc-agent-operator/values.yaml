@@ -2,7 +2,7 @@ createNamespace: false
 replicas: 3
 image:
   repository: public.ecr.aws/perfectscale-io/psc-agent-operator
-  tag: "v0.3.30"
+  tag: "v0.3.31"
 args:
   - --config=/etc/operator/operator-config.yaml
 resources:
@@ -52,6 +52,9 @@ operatorConfig:
   helm:
     # Wait timeout for each agent helm install/upgrade/uninstall.
     timeout: "10m"
+    # true skips the agent charts' crds/ on install and upgrade, for a second operator on a cluster whose agent CRDs
+    # another release owns. Also set crdUpgradeHook.enabled=false in each agent's valuesOverride.
+    skipCRDs: false
 webhook:
   singletonName: "agents"
   allowArbitraryName: false

@@ -31,3 +31,4 @@ data:
       telemetry_url: {{ .Values.operatorConfig.apiClient.telemetryUrl | quote }}
     helm:
       timeout: {{ .Values.operatorConfig.helm.timeout | quote }}
+      skip_crds: {{ .Values.operatorConfig.helm.skipCRDs | default false }}
