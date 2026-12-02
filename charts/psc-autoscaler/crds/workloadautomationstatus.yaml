@@ -79,6 +79,8 @@ spec:
                   properties:
                     initPhaseDurationMinutes:
                       type: integer
+                    initPhaseDurationSource:
+                      type: string
                 replicas:
                   type: integer
             status:
