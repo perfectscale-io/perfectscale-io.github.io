@@ -5,7 +5,29 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.651663706Z"
+    created: "2026-12-02T10:22:03.930161346Z"
+    dependencies:
+    - condition: settings.deployKubeStateMetrics
+      name: kube-state-metrics
+      repository: https://prometheus-community.github.io/helm-charts
+      version: 8.4.0
+    - condition: settings.deployWindowsExporter
+      name: prometheus-windows-exporter
+      repository: https://prometheus-community.github.io/helm-charts
+      version: 0.9.0
+    description: PerfectScale data exporter
+    digest: 9443af496ccd23383032d2d932b1bf5de3dc7970bff7a9cb38913d90705e3038
+    kubeVersion: '>=1.21.0-0'
+    name: exporter
+    type: application
+    urls:
+    - exporter-v1.1.47.tgz
+    version: v1.1.47
+  - annotations:
+      charts.openshift.io/name: exporter
+    apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-02T10:22:03.925730858Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -27,7 +49,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.644941406Z"
+    created: "2026-12-02T10:22:03.918860007Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -49,7 +71,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.640044423Z"
+    created: "2026-12-02T10:22:03.914500392Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -71,7 +93,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.633115688Z"
+    created: "2026-12-02T10:22:03.907569267Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -93,7 +115,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.628933359Z"
+    created: "2026-12-02T10:22:03.90329862Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -115,7 +137,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.622347644Z"
+    created: "2026-12-02T10:22:03.896403613Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -137,7 +159,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.618085567Z"
+    created: "2026-12-02T10:22:03.892091798Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -159,7 +181,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.607462035Z"
+    created: "2026-12-02T10:22:03.881216691Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -181,7 +203,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.600377118Z"
+    created: "2026-12-02T10:22:03.874280016Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -203,7 +225,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.596129949Z"
+    created: "2026-12-02T10:22:03.870038974Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -225,7 +247,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.589521471Z"
+    created: "2026-12-02T10:22:03.863258433Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -247,7 +269,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.585304438Z"
+    created: "2026-12-02T10:22:03.858982876Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -269,7 +291,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.578533244Z"
+    created: "2026-12-02T10:22:03.852221672Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -291,7 +313,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.574342941Z"
+    created: "2026-12-02T10:22:03.847945834Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -313,7 +335,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.567718145Z"
+    created: "2026-12-02T10:22:03.84122601Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -335,7 +357,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.563517052Z"
+    created: "2026-12-02T10:22:03.837006759Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -357,7 +379,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.556936935Z"
+    created: "2026-12-02T10:22:03.830346672Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -379,7 +401,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.54643627Z"
+    created: "2026-12-02T10:22:03.819508905Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -401,7 +423,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.542260254Z"
+    created: "2026-12-02T10:22:03.815264898Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -423,7 +445,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.535719733Z"
+    created: "2026-12-02T10:22:03.80877861Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -445,7 +467,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.53151862Z"
+    created: "2026-12-02T10:22:03.804600797Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -467,7 +489,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.524377299Z"
+    created: "2026-12-02T10:22:03.798010988Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -489,7 +511,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.520196244Z"
+    created: "2026-12-02T10:22:03.793820241Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -511,7 +533,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.513630756Z"
+    created: "2026-12-02T10:22:03.787596397Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -533,7 +555,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.50957831Z"
+    created: "2026-12-02T10:22:03.783312064Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -555,7 +577,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.503125351Z"
+    created: "2026-12-02T10:22:03.778068185Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -577,7 +599,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.499226181Z"
+    created: "2026-12-02T10:22:03.772765104Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -599,7 +621,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.489042799Z"
+    created: "2026-12-02T10:22:03.761933427Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -621,7 +643,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.482858285Z"
+    created: "2026-12-02T10:22:03.75771665Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -643,7 +665,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.478938898Z"
+    created: "2026-12-02T10:22:03.751060994Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -665,7 +687,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.472887119Z"
+    created: "2026-12-02T10:22:03.746878543Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -687,7 +709,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.468951241Z"
+    created: "2026-12-02T10:22:03.740270677Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -709,7 +731,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.463993385Z"
+    created: "2026-12-02T10:22:03.736134903Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -731,7 +753,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.459006665Z"
+    created: "2026-12-02T10:22:03.729517248Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -753,7 +775,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.454313792Z"
+    created: "2026-12-02T10:22:03.725367769Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -775,7 +797,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.448675127Z"
+    created: "2026-12-02T10:22:03.718511465Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -797,7 +819,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.66973669Z"
+    created: "2026-12-02T10:22:03.951685194Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -819,7 +841,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.665746009Z"
+    created: "2026-12-02T10:22:03.947556785Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -841,7 +863,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.66109848Z"
+    created: "2026-12-02T10:22:03.940921129Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -863,7 +885,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.655663604Z"
+    created: "2026-12-02T10:22:03.93685151Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -885,7 +907,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.611460791Z"
+    created: "2026-12-02T10:22:03.885295217Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -907,7 +929,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.552769013Z"
+    created: "2026-12-02T10:22:03.826051358Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -929,7 +951,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.492895151Z"
+    created: "2026-12-02T10:22:03.768398025Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -951,7 +973,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.444673586Z"
+    created: "2026-12-02T10:22:03.714447096Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -973,7 +995,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.438307921Z"
+    created: "2026-12-02T10:22:03.705025113Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -995,7 +1017,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.084476362Z"
+    created: "2026-12-02T10:22:03.361717251Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1017,7 +1039,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.434333271Z"
+    created: "2026-12-02T10:22:03.700207617Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1039,7 +1061,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.428154122Z"
+    created: "2026-12-02T10:22:03.694059486Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1061,7 +1083,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.424279158Z"
+    created: "2026-12-02T10:22:03.690170336Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1083,7 +1105,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.418613894Z"
+    created: "2026-12-02T10:22:03.685540375Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1105,7 +1127,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.414971924Z"
+    created: "2026-12-02T10:22:03.680387705Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1127,7 +1149,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.410736975Z"
+    created: "2026-12-02T10:22:03.676618321Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1149,7 +1171,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.405312097Z"
+    created: "2026-12-02T10:22:03.670318014Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1171,7 +1193,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.401635183Z"
+    created: "2026-12-02T10:22:03.666617379Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1193,7 +1215,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.395680859Z"
+    created: "2026-12-02T10:22:03.660569186Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1215,7 +1237,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.390386684Z"
+    created: "2026-12-02T10:22:03.655301883Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1237,7 +1259,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.384393162Z"
+    created: "2026-12-02T10:22:03.649148214Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1259,7 +1281,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.380522155Z"
+    created: "2026-12-02T10:22:03.645522811Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1281,7 +1303,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.370196681Z"
+    created: "2026-12-02T10:22:03.639597269Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1303,7 +1325,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.363259509Z"
+    created: "2026-12-02T10:22:03.63595817Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1325,7 +1347,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.355370701Z"
+    created: "2026-12-02T10:22:03.631522239Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1347,7 +1369,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.342609426Z"
+    created: "2026-12-02T10:22:03.626288419Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1369,7 +1391,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.333485231Z"
+    created: "2026-12-02T10:22:03.622649861Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1391,7 +1413,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.32371558Z"
+    created: "2026-12-02T10:22:03.616450784Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1413,7 +1435,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.313877683Z"
+    created: "2026-12-02T10:22:03.611113098Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1435,7 +1457,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.30850912Z"
+    created: "2026-12-02T10:22:03.604943677Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1457,7 +1479,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.304857492Z"
+    created: "2026-12-02T10:22:03.601939954Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1479,7 +1501,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.301955825Z"
+    created: "2026-12-02T10:22:03.596698039Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1501,7 +1523,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.296882503Z"
+    created: "2026-12-02T10:22:03.593665522Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1523,7 +1545,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.294084259Z"
+    created: "2026-12-02T10:22:03.590632293Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1545,7 +1567,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.291111429Z"
+    created: "2026-12-02T10:22:03.58528548Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1567,7 +1589,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.285809741Z"
+    created: "2026-12-02T10:22:03.582323335Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1589,7 +1611,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.282943169Z"
+    created: "2026-12-02T10:22:03.579103996Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1611,7 +1633,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.276619355Z"
+    created: "2026-12-02T10:22:03.572034641Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1633,7 +1655,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.273254082Z"
+    created: "2026-12-02T10:22:03.569032281Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1655,7 +1677,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.270271584Z"
+    created: "2026-12-02T10:22:03.564664303Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1677,7 +1699,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.265155443Z"
+    created: "2026-12-02T10:22:03.560849591Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1699,7 +1721,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.262286546Z"
+    created: "2026-12-02T10:22:03.557807265Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1721,7 +1743,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.259356075Z"
+    created: "2026-12-02T10:22:03.553632861Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1743,7 +1765,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.253991009Z"
+    created: "2026-12-02T10:22:03.54944091Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1765,7 +1787,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.251117905Z"
+    created: "2026-12-02T10:22:03.546387813Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1787,7 +1809,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.248164812Z"
+    created: "2026-12-02T10:22:03.542187972Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1809,7 +1831,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.2428289Z"
+    created: "2026-12-02T10:22:03.53793655Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1831,7 +1853,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.238386266Z"
+    created: "2026-12-02T10:22:03.532964513Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1853,7 +1875,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.233259574Z"
+    created: "2026-12-02T10:22:03.525462371Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1875,7 +1897,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.230427096Z"
+    created: "2026-12-02T10:22:03.522551964Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1897,7 +1919,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.22710273Z"
+    created: "2026-12-02T10:22:03.518650411Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1919,7 +1941,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.221766585Z"
+    created: "2026-12-02T10:22:03.512198498Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1941,7 +1963,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.218814243Z"
+    created: "2026-12-02T10:22:03.501386399Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1963,7 +1985,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.215810305Z"
+    created: "2026-12-02T10:22:03.495025298Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -1985,7 +2007,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.211888433Z"
+    created: "2026-12-02T10:22:03.492076829Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2007,7 +2029,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.20112082Z"
+    created: "2026-12-02T10:22:03.486829383Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2029,7 +2051,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.195707284Z"
+    created: "2026-12-02T10:22:03.484041787Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2051,7 +2073,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.186400478Z"
+    created: "2026-12-02T10:22:03.477089632Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2069,7 +2091,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.177259923Z"
+    created: "2026-12-02T10:22:03.475024746Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2087,7 +2109,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.172401142Z"
+    created: "2026-12-02T10:22:03.472669784Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2105,7 +2127,7 @@ entries:
       charts.openshift.io/name: exporter
     apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.169074561Z"
+    created: "2026-12-02T10:22:03.468639389Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2121,7 +2143,7 @@ entries:
     version: v1.0.46
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.165425168Z"
+    created: "2026-12-02T10:22:03.459386374Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2136,7 +2158,7 @@ entries:
     version: v1.0.45
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.161807775Z"
+    created: "2026-12-02T10:22:03.45573897Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2151,7 +2173,7 @@ entries:
     version: v1.0.44
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.156739312Z"
+    created: "2026-12-02T10:22:03.452366402Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2166,7 +2188,7 @@ entries:
     version: v1.0.43
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.152809816Z"
+    created: "2026-12-02T10:22:03.448882666Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2181,7 +2203,7 @@ entries:
     version: v1.0.42
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.149673621Z"
+    created: "2026-12-02T10:22:03.444868962Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2196,7 +2218,7 @@ entries:
     version: v1.0.41
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.147969058Z"
+    created: "2026-12-02T10:22:03.438514575Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2211,7 +2233,7 @@ entries:
     version: v1.0.40
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.14244257Z"
+    created: "2026-12-02T10:22:03.430926244Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2226,7 +2248,7 @@ entries:
     version: v1.0.39
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.140708523Z"
+    created: "2026-12-02T10:22:03.427483855Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2241,7 +2263,7 @@ entries:
     version: v1.0.38
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.139157748Z"
+    created: "2026-12-02T10:22:03.424392517Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2256,7 +2278,7 @@ entries:
     version: v1.0.37
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.137555426Z"
+    created: "2026-12-02T10:22:03.420783355Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2271,7 +2293,7 @@ entries:
     version: v1.0.36
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.135895437Z"
+    created: "2026-12-02T10:22:03.415155423Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2286,7 +2308,7 @@ entries:
     version: v1.0.34
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.132116835Z"
+    created: "2026-12-02T10:22:03.412076889Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2301,7 +2323,7 @@ entries:
     version: v1.0.33
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.130501729Z"
+    created: "2026-12-02T10:22:03.409361228Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2316,7 +2338,7 @@ entries:
     version: v1.0.32
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.128939312Z"
+    created: "2026-12-02T10:22:03.407749074Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2331,7 +2353,7 @@ entries:
     version: v1.0.31
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.127375443Z"
+    created: "2026-12-02T10:22:03.406008729Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2346,7 +2368,7 @@ entries:
     version: v1.0.30
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.122034171Z"
+    created: "2026-12-02T10:22:03.400454903Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2361,7 +2383,7 @@ entries:
     version: v1.0.29
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.120507791Z"
+    created: "2026-12-02T10:22:03.398821449Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2376,7 +2398,7 @@ entries:
     version: v1.0.28
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.118940074Z"
+    created: "2026-12-02T10:22:03.397201701Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2391,7 +2413,7 @@ entries:
     version: v1.0.27
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.117385913Z"
+    created: "2026-12-02T10:22:03.39542124Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2406,7 +2428,7 @@ entries:
     version: v1.0.26
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.115719702Z"
+    created: "2026-12-02T10:22:03.392949401Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2421,7 +2443,7 @@ entries:
     version: v1.0.25
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.111963888Z"
+    created: "2026-12-02T10:22:03.389862371Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2436,7 +2458,7 @@ entries:
     version: v1.0.24
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.110382225Z"
+    created: "2026-12-02T10:22:03.388281345Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2451,7 +2473,7 @@ entries:
     version: v1.0.23
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.108816572Z"
+    created: "2026-12-02T10:22:03.386680642Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2466,7 +2488,7 @@ entries:
     version: v1.0.22
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.107038482Z"
+    created: "2026-12-02T10:22:03.3850429Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2481,7 +2503,7 @@ entries:
     version: v1.0.21
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.104940095Z"
+    created: "2026-12-02T10:22:03.382915607Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2496,7 +2518,7 @@ entries:
     version: v1.0.20
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.099284648Z"
+    created: "2026-12-02T10:22:03.377914595Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2511,7 +2533,7 @@ entries:
     version: v1.0.19
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.097749332Z"
+    created: "2026-12-02T10:22:03.376306889Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2526,7 +2548,7 @@ entries:
     version: v1.0.18
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.096234404Z"
+    created: "2026-12-02T10:22:03.374518052Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2541,7 +2563,7 @@ entries:
     version: v1.0.16
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.094640658Z"
+    created: "2026-12-02T10:22:03.372643264Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2556,7 +2578,7 @@ entries:
     version: v1.0.15
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.09253765Z"
+    created: "2026-12-02T10:22:03.368764955Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2571,7 +2593,7 @@ entries:
     version: v1.0.14
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.089209689Z"
+    created: "2026-12-02T10:22:03.367127413Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2586,7 +2608,7 @@ entries:
     version: v1.0.13
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.087654626Z"
+    created: "2026-12-02T10:22:03.365060162Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2601,7 +2623,7 @@ entries:
     version: v1.0.12
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.086104832Z"
+    created: "2026-12-02T10:22:03.363387825Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2616,7 +2638,7 @@ entries:
     version: v1.0.11
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.078569452Z"
+    created: "2026-12-02T10:22:03.355323144Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2631,7 +2653,7 @@ entries:
     version: v1.0.10
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.392002821Z"
+    created: "2026-12-02T10:22:03.656933724Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2646,7 +2668,7 @@ entries:
     version: v1.0.9
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.31689164Z"
+    created: "2026-12-02T10:22:03.612764596Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2661,7 +2683,7 @@ entries:
     version: v1.0.8
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.279985397Z"
+    created: "2026-12-02T10:22:03.573592934Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2676,7 +2698,7 @@ entries:
     version: v1.0.7
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.240035505Z"
+    created: "2026-12-02T10:22:03.534784669Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2691,7 +2713,7 @@ entries:
     version: v1.0.6
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.190229667Z"
+    created: "2026-12-02T10:22:03.480255252Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2706,7 +2728,7 @@ entries:
     version: v1.0.5
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.146208882Z"
+    created: "2026-12-02T10:22:03.434028813Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2721,7 +2743,7 @@ entries:
     version: v1.0.4
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.125723128Z"
+    created: "2026-12-02T10:22:03.402821961Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2736,7 +2758,7 @@ entries:
     version: v1.0.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.10259699Z"
+    created: "2026-12-02T10:22:03.379482445Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2751,7 +2773,7 @@ entries:
     version: v1.0.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.076545373Z"
+    created: "2026-12-02T10:22:03.353675023Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2766,7 +2788,7 @@ entries:
     version: v1.0.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.075336035Z"
+    created: "2026-12-02T10:22:03.352456609Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2781,7 +2803,7 @@ entries:
     version: v1.0.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.065013904Z"
+    created: "2026-12-02T10:22:03.342670792Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2796,7 +2818,7 @@ entries:
     version: v0.0.45
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.063807862Z"
+    created: "2026-12-02T10:22:03.341422473Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2811,7 +2833,7 @@ entries:
     version: v0.0.44
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.062638469Z"
+    created: "2026-12-02T10:22:03.340084094Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2826,7 +2848,7 @@ entries:
     version: v0.0.43
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.061409435Z"
+    created: "2026-12-02T10:22:03.337231428Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2841,7 +2863,7 @@ entries:
     version: v0.0.42
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.059350912Z"
+    created: "2026-12-02T10:22:03.335320251Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2856,7 +2878,7 @@ entries:
     version: v0.0.41
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.056723476Z"
+    created: "2026-12-02T10:22:03.334059979Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2871,7 +2893,7 @@ entries:
     version: v0.0.40
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.054552303Z"
+    created: "2026-12-02T10:22:03.331912998Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2886,7 +2908,7 @@ entries:
     version: v0.0.39
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.053353795Z"
+    created: "2026-12-02T10:22:03.330718781Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2901,7 +2923,7 @@ entries:
     version: v0.0.38
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.052174583Z"
+    created: "2026-12-02T10:22:03.329455413Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2916,7 +2938,7 @@ entries:
     version: v0.0.37
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.050989361Z"
+    created: "2026-12-02T10:22:03.326809661Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2931,7 +2953,7 @@ entries:
     version: v0.0.36
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.048572348Z"
+    created: "2026-12-02T10:22:03.324692487Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2946,7 +2968,7 @@ entries:
     version: v0.0.35
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.04628591Z"
+    created: "2026-12-02T10:22:03.323506484Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2961,7 +2983,7 @@ entries:
     version: v0.0.34
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.045159196Z"
+    created: "2026-12-02T10:22:03.322332214Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2976,7 +2998,7 @@ entries:
     version: v0.0.33
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.043983311Z"
+    created: "2026-12-02T10:22:03.32115571Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -2991,7 +3013,7 @@ entries:
     version: v0.0.32
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.042803178Z"
+    created: "2026-12-02T10:22:03.319995697Z"
     dependencies:
     - condition: settings.deployKubeStateMetrics
       name: kube-state-metrics
@@ -3006,7 +3028,7 @@ entries:
     version: v0.0.30
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.040582622Z"
+    created: "2026-12-02T10:22:03.316151505Z"
     dependencies:
     - condition: kube-state-metrics.enabled
       name: kube-state-metrics
@@ -3021,7 +3043,7 @@ entries:
     version: v0.0.29
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.038477963Z"
+    created: "2026-12-02T10:22:03.314049797Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3035,7 +3057,7 @@ entries:
     version: v0.0.28
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.0359055Z"
+    created: "2026-12-02T10:22:03.312830712Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3049,7 +3071,7 @@ entries:
     version: v0.0.27
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.034706501Z"
+    created: "2026-12-02T10:22:03.311685287Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3063,7 +3085,7 @@ entries:
     version: v0.0.26
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.033555803Z"
+    created: "2026-12-02T10:22:03.310495377Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3077,7 +3099,7 @@ entries:
     version: v0.0.25
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.032437575Z"
+    created: "2026-12-02T10:22:03.309293405Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3091,7 +3113,7 @@ entries:
     version: v0.0.24
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.031270266Z"
+    created: "2026-12-02T10:22:03.308011753Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3105,7 +3127,7 @@ entries:
     version: v0.0.23
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.0300403Z"
+    created: "2026-12-02T10:22:03.305367389Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3119,7 +3141,7 @@ entries:
     version: v0.0.22
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.027476525Z"
+    created: "2026-12-02T10:22:03.303388194Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3133,7 +3155,7 @@ entries:
     version: v0.0.21
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.025514242Z"
+    created: "2026-12-02T10:22:03.30209515Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3147,7 +3169,7 @@ entries:
     version: v0.0.20
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.023223545Z"
+    created: "2026-12-02T10:22:03.299883518Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3161,7 +3183,7 @@ entries:
     version: v0.0.19
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.022023816Z"
+    created: "2026-12-02T10:22:03.298562722Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3175,7 +3197,7 @@ entries:
     version: v0.0.18
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.02079956Z"
+    created: "2026-12-02T10:22:03.297289987Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3189,7 +3211,7 @@ entries:
     version: v0.0.17
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.018806519Z"
+    created: "2026-12-02T10:22:03.294130698Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3203,7 +3225,7 @@ entries:
     version: v0.0.16
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.015836432Z"
+    created: "2026-12-02T10:22:03.292155303Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3217,7 +3239,7 @@ entries:
     version: v0.0.15
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.014644747Z"
+    created: "2026-12-02T10:22:03.291064821Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3231,7 +3253,7 @@ entries:
     version: v0.0.14
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.013596109Z"
+    created: "2026-12-02T10:22:03.289959Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3245,7 +3267,7 @@ entries:
     version: v0.0.13
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.012531692Z"
+    created: "2026-12-02T10:22:03.288750686Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3259,7 +3281,7 @@ entries:
     version: v0.0.12
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.011371135Z"
+    created: "2026-12-02T10:22:03.28746736Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3273,7 +3295,7 @@ entries:
     version: v0.0.10
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.074116208Z"
+    created: "2026-12-02T10:22:03.351222677Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3287,7 +3309,7 @@ entries:
     version: v0.0.9
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.072945682Z"
+    created: "2026-12-02T10:22:03.349312723Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3301,7 +3323,7 @@ entries:
     version: v0.0.8
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.071729782Z"
+    created: "2026-12-02T10:22:03.346925079Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3315,7 +3337,7 @@ entries:
     version: v0.0.7
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.069177958Z"
+    created: "2026-12-02T10:22:03.345791716Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3329,7 +3351,7 @@ entries:
     version: v0.0.7-rc2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.067043273Z"
+    created: "2026-12-02T10:22:03.344711854Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3343,7 +3365,7 @@ entries:
     version: v0.0.7-rc1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.066006918Z"
+    created: "2026-12-02T10:22:03.343671125Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3357,7 +3379,7 @@ entries:
     version: v0.0.6
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.05553653Z"
+    created: "2026-12-02T10:22:03.332909854Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3371,7 +3393,7 @@ entries:
     version: v0.0.4
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.041627823Z"
+    created: "2026-12-02T10:22:03.31875908Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3385,7 +3407,7 @@ entries:
     version: v0.0.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.024300175Z"
+    created: "2026-12-02T10:22:03.300945156Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3399,7 +3421,7 @@ entries:
     version: v0.0.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.010209587Z"
+    created: "2026-12-02T10:22:03.285711847Z"
     dependencies:
     - name: kube-state-metrics
       repository: https://prometheus-community.github.io/helm-charts
@@ -3413,7 +3435,7 @@ entries:
     version: v0.0.1
   perfectscale-argocd-helpers:
   - apiVersion: v2
-    created: "2026-12-02T10:20:18.671400786Z"
+    created: "2026-12-02T10:22:03.952545243Z"
     description: Helpers to enable GitOps Automation
     digest: 4f294a5a294d067b63e54195b1331b30ae7f796d9ca98102db8b0f64f51521d8
     name: perfectscale-argocd-helpers
@@ -3421,7 +3443,7 @@ entries:
     - perfectscale-argocd-helpers-v0.0.15.tgz
     version: v0.0.15
   - apiVersion: v2
-    created: "2026-12-02T10:20:18.671138156Z"
+    created: "2026-12-02T10:22:03.95239975Z"
     description: Helpers to enable GitOps Automation
     digest: 70dc67cf93f6b5530afa598c9ae88e8d7415f92274073d581d0fd537ab413302
     name: perfectscale-argocd-helpers
@@ -3429,7 +3451,7 @@ entries:
     - perfectscale-argocd-helpers-v0.0.14.tgz
     version: v0.0.14
   - apiVersion: v2
-    created: "2026-12-02T10:20:18.67086721Z"
+    created: "2026-12-02T10:22:03.952218238Z"
     description: Helpers to enable GitOps Automation
     digest: e03cfd98a009d5d723696fa51b99ce3ff8b306812523b11d3b0b8bba3c48507c
     name: perfectscale-argocd-helpers
@@ -3437,7 +3459,7 @@ entries:
     - perfectscale-argocd-helpers-v0.0.13.tgz
     version: v0.0.13
   - apiVersion: v2
-    created: "2026-12-02T10:20:18.670580836Z"
+    created: "2026-12-02T10:22:03.952057575Z"
     description: Helpers to enable GitOps Automation
     digest: 1c9b71397236ad0930345c7fe6817f760c17e2ae439655e2fe7d055a25b6dcb3
     name: perfectscale-argocd-helpers
@@ -3445,7 +3467,7 @@ entries:
     - perfectscale-argocd-helpers-v0.0.12.tgz
     version: v0.0.12
   - apiVersion: v2
-    created: "2026-12-02T10:20:18.670293389Z"
+    created: "2026-12-02T10:22:03.951882035Z"
     description: Helpers to enable GitOps Automation
     digest: 3dbfa3974580351df7213f260ab3f96892bf90e5e9caa4cae670ebcc3c025de0
     name: perfectscale-argocd-helpers
@@ -3455,7 +3477,7 @@ entries:
   psc-agent-operator:
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.685938879Z"
+    created: "2026-12-02T10:22:03.968649382Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 769aca654c4e6390b83b436a15d040d25d27b3a6ddfcedd570233aee622c3a4f
     name: psc-agent-operator
@@ -3465,7 +3487,7 @@ entries:
     version: v0.3.30
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.684763665Z"
+    created: "2026-12-02T10:22:03.966154559Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 712f7c1ce480ff308890b893af732293675690fcf9c37b903eb561696a281746
     name: psc-agent-operator
@@ -3475,7 +3497,7 @@ entries:
     version: v0.3.29
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.68416128Z"
+    created: "2026-12-02T10:22:03.964557831Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 2ea13bbfc7e128405c99477e8463827c4380424bea10ab29dd69b7df5e217ee6
     name: psc-agent-operator
@@ -3485,7 +3507,7 @@ entries:
     version: v0.3.28
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.683024117Z"
+    created: "2026-12-02T10:22:03.964007606Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 1f2490a1f8f5164fda661223dfcd4ae1cf2a15d39b9742225a7a4abd35964f69
     name: psc-agent-operator
@@ -3495,7 +3517,7 @@ entries:
     version: v0.3.27
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.681805031Z"
+    created: "2026-12-02T10:22:03.963385755Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 52cc94c223c85b501335ef472116ec5dafbf1535f37068b2d887681d3f0fca5c
     name: psc-agent-operator
@@ -3505,7 +3527,7 @@ entries:
     version: v0.3.26
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.680509059Z"
+    created: "2026-12-02T10:22:03.962752504Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 1b036a0e0fd19cc5b6cb40c0a9009473da24d641ba284bf7b389f55d122435e3
     name: psc-agent-operator
@@ -3515,7 +3537,7 @@ entries:
     version: v0.3.25
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.679769528Z"
+    created: "2026-12-02T10:22:03.962199483Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 3e3c3bd089ad2ca1de123958e4ace34aa470ef825b7100d28618e7550120ca82
     name: psc-agent-operator
@@ -3525,7 +3547,7 @@ entries:
     version: v0.3.24
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.679233187Z"
+    created: "2026-12-02T10:22:03.961646332Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 4eda00d940953b2cd257432c4b8273bdd20fd8b47b30639bbcbc2af614de4dcb
     name: psc-agent-operator
@@ -3535,7 +3557,7 @@ entries:
     version: v0.3.23
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.678673582Z"
+    created: "2026-12-02T10:22:03.961081429Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: f9659839054036791b2af281dec388fd00c0e7302601d9b7215e5c0686335f5e
     name: psc-agent-operator
@@ -3545,7 +3567,7 @@ entries:
     version: v0.3.22
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.678141619Z"
+    created: "2026-12-02T10:22:03.960523879Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 46590011bf7f5272fe89e0c03a28fe585317f9cac381f4314d9572c93d793184
     name: psc-agent-operator
@@ -3555,7 +3577,7 @@ entries:
     version: v0.3.21
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.677571465Z"
+    created: "2026-12-02T10:22:03.959971269Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 450190340953feff75125ac4e5f2ce0ba3e1048d09943ae7ae37f7185568f3c4
     name: psc-agent-operator
@@ -3565,7 +3587,7 @@ entries:
     version: v0.3.20
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.676531082Z"
+    created: "2026-12-02T10:22:03.958807149Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 851d8c1490a50cfc41cdcb182f592e56c3902c42075ec63784bc6da631b4d988
     name: psc-agent-operator
@@ -3575,7 +3597,7 @@ entries:
     version: v0.3.19
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.675981126Z"
+    created: "2026-12-02T10:22:03.958239249Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 5a7a867db20116cc200662ffdf2e6b82c1268956eadb92893a1c851091893a6d
     name: psc-agent-operator
@@ -3585,7 +3607,7 @@ entries:
     version: v0.3.18
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.675423094Z"
+    created: "2026-12-02T10:22:03.957000861Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 7a5ce5dbe13e93e4833be9b4c4d1f5193e62a48083d82a4c07426a8fd61099f5
     name: psc-agent-operator
@@ -3595,7 +3617,7 @@ entries:
     version: v0.3.17
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.674802986Z"
+    created: "2026-12-02T10:22:03.955780605Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 8577d8562e3de40c1189df795c5c7b7917a30dda6cab172a421dc90cd4562ddb
     name: psc-agent-operator
@@ -3605,7 +3627,7 @@ entries:
     version: v0.3.13
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.674154315Z"
+    created: "2026-12-02T10:22:03.954466589Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 90011c129b4ef13c3f4cf67d09c3b49759e4da6ffd32978021b0a52e9c106090
     name: psc-agent-operator
@@ -3615,7 +3637,7 @@ entries:
     version: v0.3.12
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.67357838Z"
+    created: "2026-12-02T10:22:03.953665321Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: b0826975619aee69ea504a9af717fd156fac00a405a7dc20e757e9e957edfc5f
     name: psc-agent-operator
@@ -3625,7 +3647,7 @@ entries:
     version: v0.3.10
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.689082377Z"
+    created: "2026-12-02T10:22:03.971979589Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 68ece62aff4e3cac33b7fb23b6145be8e5294bec9347ef05e322e6decf9f194a
     name: psc-agent-operator
@@ -3635,7 +3657,7 @@ entries:
     version: v0.3.9
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.688551687Z"
+    created: "2026-12-02T10:22:03.971429414Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: a5c9a1966248b17b9499c1110bfa8c9a9d44fe3b0ab45786a862e337e0fba8be
     name: psc-agent-operator
@@ -3645,7 +3667,7 @@ entries:
     version: v0.3.8
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.688003964Z"
+    created: "2026-12-02T10:22:03.970888326Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 4cd938da4f110e6096ca6b33303d65da14aa7afbc35ee0400dfecda343f85b94
     name: psc-agent-operator
@@ -3655,7 +3677,7 @@ entries:
     version: v0.3.7
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.6874823Z"
+    created: "2026-12-02T10:22:03.97033805Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: e514fbe52aa1c07279bb26dd4522866a183f60d013f3f4a7c4d43a24f7f61a65
     name: psc-agent-operator
@@ -3665,7 +3687,7 @@ entries:
     version: v0.3.6
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.686982026Z"
+    created: "2026-12-02T10:22:03.969766394Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 348c111d767bc034ae0dade31547b72591c2832c110ab734e61dadcb7dd1ca4e
     name: psc-agent-operator
@@ -3675,7 +3697,7 @@ entries:
     version: v0.3.5
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.686455403Z"
+    created: "2026-12-02T10:22:03.969226127Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: fcdf2531a5dc980a22219f461932d10cf0f902b9d712462ac8136a9bd0cdb245
     name: psc-agent-operator
@@ -3685,7 +3707,7 @@ entries:
     version: v0.3.4
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.685309153Z"
+    created: "2026-12-02T10:22:03.967336012Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 78a58168e5b35d73c7ab7967153858403cc0768de33356d884e37af0616e1e85
     name: psc-agent-operator
@@ -3695,7 +3717,7 @@ entries:
     version: v0.3.3
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.677047166Z"
+    created: "2026-12-02T10:22:03.959367183Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 174d22733fcc5c6f2461a6464c4e52759100944426f6c00bcda9b4bdb9179f0b
     name: psc-agent-operator
@@ -3705,7 +3727,7 @@ entries:
     version: v0.3.2
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.672525967Z"
+    created: "2026-12-02T10:22:03.953126618Z"
     description: Helm chart for the PerfectScale Agent Operator
     digest: 78f63cd222148cb03889c606e1a39f17f8eb350670a3780589cad148109caae8
     name: psc-agent-operator
@@ -3716,7 +3738,7 @@ entries:
   psc-agents-operator:
   - apiVersion: v2
     appVersion: 0.1.0
-    created: "2026-12-02T10:20:18.689534291Z"
+    created: "2026-12-02T10:22:03.97245816Z"
     description: Helm chart for the PerfectScale Agents Operator
     digest: f817769118a0603862959345f30cc55b2adad377a3e5939b707162418976f64e
     name: psc-agents-operator
@@ -3727,7 +3749,7 @@ entries:
   psc-autoscaler:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.83040032Z"
+    created: "2026-12-02T10:22:04.111059574Z"
     description: A Helm chart for Kubernetes
     digest: d9178751b749a3d2e7f91d8964d6dafec45b04ce2afb19d188353dfcea64b645
     name: psc-autoscaler
@@ -3737,7 +3759,7 @@ entries:
     version: v1.0.83
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.828667284Z"
+    created: "2026-12-02T10:22:04.109178594Z"
     description: A Helm chart for Kubernetes
     digest: 61c4547394858d55368a2484b50581b4ef1ef4efacc901f692cafb4aa2d1705a
     name: psc-autoscaler
@@ -3747,7 +3769,7 @@ entries:
     version: v1.0.82
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.824747338Z"
+    created: "2026-12-02T10:22:04.105382157Z"
     description: A Helm chart for Kubernetes
     digest: 1cc067602fb63ef6e96a8410074cd8944578171c8ac7ad6d2976e832f7e2adf7
     name: psc-autoscaler
@@ -3757,7 +3779,7 @@ entries:
     version: v1.0.81
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.823104221Z"
+    created: "2026-12-02T10:22:04.103676386Z"
     description: A Helm chart for Kubernetes
     digest: f4a5e4328b8c4c14425a6000613f0760f4bb25021c1447fb401766d63056ec5b
     name: psc-autoscaler
@@ -3767,7 +3789,7 @@ entries:
     version: v1.0.80
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.820785913Z"
+    created: "2026-12-02T10:22:04.101275788Z"
     description: A Helm chart for Kubernetes
     digest: 70841c67a16588b907ea8349a4fbf2b59762fa693c451296304ce8a924be7850
     name: psc-autoscaler
@@ -3777,7 +3799,7 @@ entries:
     version: v1.0.79
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.819102379Z"
+    created: "2026-12-02T10:22:04.09892153Z"
     description: A Helm chart for Kubernetes
     digest: f08a035cf2424d6c23f2ec686a0a04816dd0354400ad38dd5734160c297361fc
     name: psc-autoscaler
@@ -3787,7 +3809,7 @@ entries:
     version: v1.0.78
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.815554847Z"
+    created: "2026-12-02T10:22:04.095651603Z"
     description: A Helm chart for Kubernetes
     digest: d961483bf802801111a2054d1efc725e33fbde3db2f6948e5cc7b664ae16e4e4
     name: psc-autoscaler
@@ -3797,7 +3819,7 @@ entries:
     version: v1.0.77
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.812433376Z"
+    created: "2026-12-02T10:22:04.094027557Z"
     description: A Helm chart for Kubernetes
     digest: 12ad8ab1f7f3652658d09c4884aae447a6754aafaf6ed36607374e1c6938a88e
     name: psc-autoscaler
@@ -3807,7 +3829,7 @@ entries:
     version: v1.0.76
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.810787574Z"
+    created: "2026-12-02T10:22:04.092375698Z"
     description: A Helm chart for Kubernetes
     digest: 0ceea0eee631c35ea95bfeadd5a2343c698230312ba1e71e1d23dd717a80f890
     name: psc-autoscaler
@@ -3817,7 +3839,7 @@ entries:
     version: v1.0.74
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.809303754Z"
+    created: "2026-12-02T10:22:04.090794633Z"
     description: A Helm chart for Kubernetes
     digest: bc5f84b51537af7c4e99ca0b424083fa8932fd00c0881694fff774e2ce2b78a4
     name: psc-autoscaler
@@ -3827,7 +3849,7 @@ entries:
     version: v1.0.73
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.807118296Z"
+    created: "2026-12-02T10:22:04.088157672Z"
     description: A Helm chart for Kubernetes
     digest: da49619e4111b90aef5970d34d06bcfc798ab3b00db1b447ae4df24a12443e8f
     name: psc-autoscaler
@@ -3837,7 +3859,7 @@ entries:
     version: v1.0.72
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.804142079Z"
+    created: "2026-12-02T10:22:04.085517902Z"
     description: A Helm chart for Kubernetes
     digest: 3d6f3a14f651cb6003bdef9bb2e0dfcbf067d86f14405fb7723df9dbb3937f5e
     name: psc-autoscaler
@@ -3847,7 +3869,7 @@ entries:
     version: v1.0.71
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.802631429Z"
+    created: "2026-12-02T10:22:04.084054638Z"
     description: A Helm chart for Kubernetes
     digest: c1f1afec1543ce26c0e7ee8a26b55be87cf53fb11dc55fc617521484c0c32b1d
     name: psc-autoscaler
@@ -3857,7 +3879,7 @@ entries:
     version: v1.0.70
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.800378112Z"
+    created: "2026-12-02T10:22:04.081836834Z"
     description: A Helm chart for Kubernetes
     digest: 0d6f3de4baad778250e6e587dff7dd276e7114799110e5cc5138072efbc4c441
     name: psc-autoscaler
@@ -3867,7 +3889,7 @@ entries:
     version: v1.0.69
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.798696853Z"
+    created: "2026-12-02T10:22:04.079476223Z"
     description: A Helm chart for Kubernetes
     digest: c3b63ddcba2ebedf3fb614517ddcf46c21f02c3e756e779e066dd0587f7f661b
     name: psc-autoscaler
@@ -3877,7 +3899,7 @@ entries:
     version: v1.0.67
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.795441335Z"
+    created: "2026-12-02T10:22:04.07661154Z"
     description: A Helm chart for Kubernetes
     digest: a4d9c33b6cabd8aa6f5972400f98e1a87ba000a5f453a39926ae600888f8cc29
     name: psc-autoscaler
@@ -3887,7 +3909,7 @@ entries:
     version: v1.0.66
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.793706336Z"
+    created: "2026-12-02T10:22:04.075173804Z"
     description: A Helm chart for Kubernetes
     digest: 5b156d40a1e6b84df02a52512ccadb76b9c79a201cf0184b2b9ae8830d2db393
     name: psc-autoscaler
@@ -3897,7 +3919,7 @@ entries:
     version: v1.0.65
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.79229423Z"
+    created: "2026-12-02T10:22:04.073763269Z"
     description: A Helm chart for Kubernetes
     digest: aa36fb1febfc12e4a87ebf103c463c9922f26a9ae452dba86d3b4da77c119cd8
     name: psc-autoscaler
@@ -3907,7 +3929,7 @@ entries:
     version: v1.0.64
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.790895979Z"
+    created: "2026-12-02T10:22:04.072229432Z"
     description: A Helm chart for Kubernetes
     digest: 8cb13aa4a9071de3f1e467d36983f37df7be5bda66602af0a6fb70e124b748c4
     name: psc-autoscaler
@@ -3917,7 +3939,7 @@ entries:
     version: v1.0.63
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.789171006Z"
+    created: "2026-12-02T10:22:04.069913746Z"
     description: A Helm chart for Kubernetes
     digest: f439bee798e81d0031a8debe80fb8aaca4e44e23d4a354130a99c60c925cfc7a
     name: psc-autoscaler
@@ -3927,7 +3949,7 @@ entries:
     version: v1.0.62
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.786075868Z"
+    created: "2026-12-02T10:22:04.067203594Z"
     description: A Helm chart for Kubernetes
     digest: b73cdbe5ee10f5089cd4720c4701ac32b06c2cb4e99cc97634a8dc6ecd5e814b
     name: psc-autoscaler
@@ -3937,7 +3959,7 @@ entries:
     version: v1.0.61
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.780009202Z"
+    created: "2026-12-02T10:22:04.065797588Z"
     description: A Helm chart for Kubernetes
     digest: 3fcedca3ae758fa6a05a15c034e8a0dd09771f0286db4925222b71cb6cc1dd45
     name: psc-autoscaler
@@ -3947,7 +3969,7 @@ entries:
     version: v1.0.60
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.778005321Z"
+    created: "2026-12-02T10:22:04.063752318Z"
     description: A Helm chart for Kubernetes
     digest: dab0623f04b1bd2712cffacd52bfd8123aa6085b2ae8435c313997b93199981b
     name: psc-autoscaler
@@ -3957,7 +3979,7 @@ entries:
     version: v1.0.59
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.77668177Z"
+    created: "2026-12-02T10:22:04.062380176Z"
     description: A Helm chart for Kubernetes
     digest: 6f813777c2078a2f67ac7992aca90e14abf659040cbc6dd66f8cb402e624e9ce
     name: psc-autoscaler
@@ -3967,7 +3989,7 @@ entries:
     version: v1.0.58
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.775384197Z"
+    created: "2026-12-02T10:22:04.060151444Z"
     description: A Helm chart for Kubernetes
     digest: 2b0088553b1024d423b63bcae34f05d6608134db1ba59102a035f9a0e9badcda
     name: psc-autoscaler
@@ -3977,7 +3999,7 @@ entries:
     version: v1.0.57
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.773199992Z"
+    created: "2026-12-02T10:22:04.057779219Z"
     description: A Helm chart for Kubernetes
     digest: b2a045624ee8adea1a36d58995f093f6af9ef4881d6885bbfe12f049061adf54
     name: psc-autoscaler
@@ -3987,7 +4009,7 @@ entries:
     version: v1.0.56
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.770868296Z"
+    created: "2026-12-02T10:22:04.056608265Z"
     description: A Helm chart for Kubernetes
     digest: 1b43a759bf31cec55558cf75f6fca1a94c79c61e5a0e83fddfd251c464ad338c
     name: psc-autoscaler
@@ -3997,7 +4019,7 @@ entries:
     version: v1.0.55
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.769717187Z"
+    created: "2026-12-02T10:22:04.055434867Z"
     description: A Helm chart for Kubernetes
     digest: f12a2efa35f103a23a1be5a7c3760de7f44a85c471560e845a4f11596a922e26
     name: psc-autoscaler
@@ -4007,7 +4029,7 @@ entries:
     version: v1.0.54
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.768557682Z"
+    created: "2026-12-02T10:22:04.054244577Z"
     description: A Helm chart for Kubernetes
     digest: 17706ffd226a16f6230e104d5b4651e10cb49c81eb48c23734f08fec8c9f258f
     name: psc-autoscaler
@@ -4017,7 +4039,7 @@ entries:
     version: v1.0.53
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.767409088Z"
+    created: "2026-12-02T10:22:04.05238238Z"
     description: A Helm chart for Kubernetes
     digest: aa0d29d349b1546d906b0b30f6e81a73c35da5bf634866aff66eaf2432be302a
     name: psc-autoscaler
@@ -4027,7 +4049,7 @@ entries:
     version: v1.0.51
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.765711421Z"
+    created: "2026-12-02T10:22:04.049930668Z"
     description: A Helm chart for Kubernetes
     digest: 8976d16747a410664ffc43d7e2960bb19d03d899736f031771f198bfab32d03c
     name: psc-autoscaler
@@ -4037,7 +4059,7 @@ entries:
     version: v1.0.50
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.762298336Z"
+    created: "2026-12-02T10:22:04.047974747Z"
     description: A Helm chart for Kubernetes
     digest: c084aad3dc23645d676668f9a6e599ea283b3474033ddce6aaa7bfd013871b5a
     name: psc-autoscaler
@@ -4047,7 +4069,7 @@ entries:
     version: v1.0.49
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.761186721Z"
+    created: "2026-12-02T10:22:04.046845692Z"
     description: A Helm chart for Kubernetes
     digest: 5e7bcfc9b77888719d31f7f1f38d52556e505cded483050ce7879c2a03a80c51
     name: psc-autoscaler
@@ -4057,7 +4079,7 @@ entries:
     version: v1.0.48
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.76012566Z"
+    created: "2026-12-02T10:22:04.045698813Z"
     description: A Helm chart for Kubernetes
     digest: a4533d3fb9f02886967290a8c998bffdeb4a451a95c8c6a190be6d6df95177e2
     name: psc-autoscaler
@@ -4067,7 +4089,7 @@ entries:
     version: v1.0.47
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.759044492Z"
+    created: "2026-12-02T10:22:04.044557205Z"
     description: A Helm chart for Kubernetes
     digest: 71acc045e345e35fb6d4b0d5eafd6ef05162518e10272d74b2d801b35ac296d3
     name: psc-autoscaler
@@ -4077,7 +4099,7 @@ entries:
     version: v1.0.46
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.757812682Z"
+    created: "2026-12-02T10:22:04.042138593Z"
     description: A Helm chart for Kubernetes
     digest: c466670ba047624b10c430da547176e5ffc434090036de77f598e90df27836b9
     name: psc-autoscaler
@@ -4087,7 +4109,7 @@ entries:
     version: v1.0.45
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.755446396Z"
+    created: "2026-12-02T10:22:04.040137627Z"
     description: A Helm chart for Kubernetes
     digest: 9286651c1461324eeaf432f8c692d46db7ce6b9bbec2a4174c75f17c10fa833b
     name: psc-autoscaler
@@ -4097,7 +4119,7 @@ entries:
     version: v1.0.44
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.753422869Z"
+    created: "2026-12-02T10:22:04.039054399Z"
     description: A Helm chart for Kubernetes
     digest: 1ebf843d0ebb12a5e7dd7414af2cd246ddd4f963e7ee4a934e30423c2c12c592
     name: psc-autoscaler
@@ -4107,7 +4129,7 @@ entries:
     version: v1.0.43
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.752364462Z"
+    created: "2026-12-02T10:22:04.037823472Z"
     description: A Helm chart for Kubernetes
     digest: 7ab04fadcac57960c3e6d69b51f10a4bf7c2839d5cb8ecaf39b0b8dbb59cc204
     name: psc-autoscaler
@@ -4117,7 +4139,7 @@ entries:
     version: v1.0.42
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.751433495Z"
+    created: "2026-12-02T10:22:04.036788574Z"
     description: A Helm chart for Kubernetes
     digest: 0c1a083336e40b23fbae4b5ce6d058fb1982e56a6e332913be49a9274c101090
     name: psc-autoscaler
@@ -4127,7 +4149,7 @@ entries:
     version: v1.0.41
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.750513627Z"
+    created: "2026-12-02T10:22:04.035777922Z"
     description: A Helm chart for Kubernetes
     digest: 467398499e38cbda243c23e394b007eb70d5d74dea9c3b6f4f279a1c8ae50a15
     name: psc-autoscaler
@@ -4137,7 +4159,7 @@ entries:
     version: v1.0.40
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.74858131Z"
+    created: "2026-12-02T10:22:04.032724543Z"
     description: A Helm chart for Kubernetes
     digest: 140a7e624e7d2203efa70dcdf916818c9759989f13080bdb337b690dfeeafa5e
     name: psc-autoscaler
@@ -4147,7 +4169,7 @@ entries:
     version: v1.0.39
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.746601493Z"
+    created: "2026-12-02T10:22:04.031040614Z"
     description: A Helm chart for Kubernetes
     digest: a9796da77fbea06ce995c0016c942b6d44061f2eaac04b92956bb7feeaf001f4
     name: psc-autoscaler
@@ -4157,7 +4179,7 @@ entries:
     version: v1.0.38
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.744809117Z"
+    created: "2026-12-02T10:22:04.030096096Z"
     description: A Helm chart for Kubernetes
     digest: 718ed9e8cd1e153e1113af0fc478a4c4d6d578e0103ba8ec35046ee3e24246b4
     name: psc-autoscaler
@@ -4167,7 +4189,7 @@ entries:
     version: v1.0.35
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.744002461Z"
+    created: "2026-12-02T10:22:04.029220849Z"
     description: A Helm chart for Kubernetes
     digest: 8c5e1a984362d4b8ebf04f97de731c740d9fe1e7b5094843bda8b6b9eb931984
     name: psc-autoscaler
@@ -4177,7 +4199,7 @@ entries:
     version: v1.0.34
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.743156281Z"
+    created: "2026-12-02T10:22:04.028229563Z"
     description: A Helm chart for Kubernetes
     digest: 5be6bd00b0719e2f853fa9559591c4783acbf55b5a01ec4d6fb41dcbecfe196f
     name: psc-autoscaler
@@ -4187,7 +4209,7 @@ entries:
     version: v1.0.33
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.742334016Z"
+    created: "2026-12-02T10:22:04.027262463Z"
     description: A Helm chart for Kubernetes
     digest: 854346e581cec94e66683253af571138a2e3bdba34b9111fd50add0890ed437c
     name: psc-autoscaler
@@ -4197,7 +4219,7 @@ entries:
     version: v1.0.32
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.741480122Z"
+    created: "2026-12-02T10:22:04.026341259Z"
     description: A Helm chart for Kubernetes
     digest: 6ab7e1bd5c9783154067f14a617e1fb332948289df01a406480aceef47b5a57c
     name: psc-autoscaler
@@ -4207,7 +4229,7 @@ entries:
     version: v1.0.31
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.740604778Z"
+    created: "2026-12-02T10:22:04.024133595Z"
     description: A Helm chart for Kubernetes
     digest: df97231bd0d1d12573797f34f5c71e2b0f1c4e9642f0bdd7a168dc68467a7b4a
     name: psc-autoscaler
@@ -4217,7 +4239,7 @@ entries:
     version: v1.0.30
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.73716876Z"
+    created: "2026-12-02T10:22:04.021576725Z"
     description: A Helm chart for Kubernetes
     digest: 2f34bbf556f8028119fe6a5a8122fc690f83487afc77f0ce0f584a3ed9a09a4a
     name: psc-autoscaler
@@ -4227,7 +4249,7 @@ entries:
     version: v1.0.29
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.736003695Z"
+    created: "2026-12-02T10:22:04.020735402Z"
     description: A Helm chart for Kubernetes
     digest: 264691aadf2a30c41a179348595fcabd2de27cf7364620bd8edacc2b95dfefa8
     name: psc-autoscaler
@@ -4237,7 +4259,7 @@ entries:
     version: v1.0.28
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.735126948Z"
+    created: "2026-12-02T10:22:04.019879711Z"
     description: A Helm chart for Kubernetes
     digest: 5bb24dbf4268398feb331839acd901d165909193fe6044cdd954fa74c5c32a2c
     name: psc-autoscaler
@@ -4247,7 +4269,7 @@ entries:
     version: v1.0.27
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.734245172Z"
+    created: "2026-12-02T10:22:04.019042646Z"
     description: A Helm chart for Kubernetes
     digest: fc08a1baefe549e5d8f0ce0a9b08e08d1d4304789a4a64413451faddf81d3754
     name: psc-autoscaler
@@ -4257,7 +4279,7 @@ entries:
     version: v1.0.26
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.733421915Z"
+    created: "2026-12-02T10:22:04.01812035Z"
     description: A Helm chart for Kubernetes
     digest: cb046028ed2451515c69eeff83da9903348a7c06057c63f67f7f1280ff612a74
     name: psc-autoscaler
@@ -4267,7 +4289,7 @@ entries:
     version: v1.0.25
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.732585904Z"
+    created: "2026-12-02T10:22:04.016574328Z"
     description: A Helm chart for Kubernetes
     digest: b1a784070d3f53f8f37c6d72612ab1e857ec5dfed1698fafc5a88e164b103061
     name: psc-autoscaler
@@ -4277,7 +4299,7 @@ entries:
     version: v1.0.24
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.731676066Z"
+    created: "2026-12-02T10:22:04.014913903Z"
     description: A Helm chart for Kubernetes
     digest: 9b8e30943a930f303957d1ec4a48acfdda3c8c0d7cc526c25d8b11c6f66bf0e1
     name: psc-autoscaler
@@ -4287,7 +4309,7 @@ entries:
     version: v1.0.23
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.730045832Z"
+    created: "2026-12-02T10:22:04.01330777Z"
     description: A Helm chart for Kubernetes
     digest: 162b2778a1e28ebfcd0a23d4d2da8d3fa2ac4bd2ad4619b883f81f129d5f9af4
     name: psc-autoscaler
@@ -4297,7 +4319,7 @@ entries:
     version: v1.0.22
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.728402885Z"
+    created: "2026-12-02T10:22:04.012525929Z"
     description: A Helm chart for Kubernetes
     digest: a32155337d530038cd56d3223411000bc7430184ecce1b7978f447605f16b474
     name: psc-autoscaler
@@ -4307,7 +4329,7 @@ entries:
     version: v1.0.21
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.727175954Z"
+    created: "2026-12-02T10:22:04.011736703Z"
     description: A Helm chart for Kubernetes
     digest: 1f4042045ced1b4135432b190370bc93a88db710ce2b3170d40951429423a557
     name: psc-autoscaler
@@ -4317,7 +4339,7 @@ entries:
     version: v1.0.20
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.725664132Z"
+    created: "2026-12-02T10:22:04.01020442Z"
     description: A Helm chart for Kubernetes
     digest: dbb72f56625f198274a81a5c905b20429164899def6a166a29c3abef6f07378f
     name: psc-autoscaler
@@ -4327,7 +4349,7 @@ entries:
     version: v1.0.19
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.724879777Z"
+    created: "2026-12-02T10:22:04.009224906Z"
     description: A Helm chart for Kubernetes
     digest: 05a8b8508c70ce02b53454a87153e814d5eae57bfcdd054a50ad35c03cd6a5b7
     name: psc-autoscaler
@@ -4337,7 +4359,7 @@ entries:
     version: v1.0.18
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.72412597Z"
+    created: "2026-12-02T10:22:04.00759968Z"
     description: A Helm chart for Kubernetes
     digest: 7b90c20fa911b8b07405b96c31a27c81941244f1e5cc44f063529ed59064acdf
     name: psc-autoscaler
@@ -4347,7 +4369,7 @@ entries:
     version: v1.0.17
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.723346314Z"
+    created: "2026-12-02T10:22:04.005910751Z"
     description: A Helm chart for Kubernetes
     digest: c1f48b663f286b57244f76f02403480b703865cd0c166e3d00e75f8532c2d55d
     name: psc-autoscaler
@@ -4357,7 +4379,7 @@ entries:
     version: v1.0.16
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.72211065Z"
+    created: "2026-12-02T10:22:04.004359028Z"
     description: A Helm chart for Kubernetes
     digest: 5725eda0b41d269e370e7628a165e4b5bf5b6a29b0fe9da6e7a9e3c31cc7658c
     name: psc-autoscaler
@@ -4367,7 +4389,7 @@ entries:
     version: v1.0.15
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.720518968Z"
+    created: "2026-12-02T10:22:04.003559634Z"
     description: A Helm chart for Kubernetes
     digest: 2c1803d9e46fffc418e40f8d199ddfa67d951fd2b89c100f4a0883ef6fe79495
     name: psc-autoscaler
@@ -4377,7 +4399,7 @@ entries:
     version: v1.0.14
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.718913671Z"
+    created: "2026-12-02T10:22:04.002820292Z"
     description: A Helm chart for Kubernetes
     digest: 7944ddcff322e24a9e7a8f74ecbe8e86fad75a151d9ec8963d92384a7800f127
     name: psc-autoscaler
@@ -4387,7 +4409,7 @@ entries:
     version: v1.0.13
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.718208244Z"
+    created: "2026-12-02T10:22:04.002060773Z"
     description: A Helm chart for Kubernetes
     digest: 517d33cc2a5eaf273e9473763cc2224e9ffb9ff8269fbdf15b0b148f524f5b97
     name: psc-autoscaler
@@ -4397,7 +4419,7 @@ entries:
     version: v1.0.12
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.717488871Z"
+    created: "2026-12-02T10:22:04.001307405Z"
     description: A Helm chart for Kubernetes
     digest: 4b6c01bac4b0514eb64377d2e39a73dde37fb2a11a84143e117851c565262152
     name: psc-autoscaler
@@ -4407,7 +4429,7 @@ entries:
     version: v1.0.11
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.716764549Z"
+    created: "2026-12-02T10:22:04.000545501Z"
     description: A Helm chart for Kubernetes
     digest: aa5d6013056233373ae0c31543ba59453e0f2e891f2f0c8bc328b371868f5fe0
     name: psc-autoscaler
@@ -4417,7 +4439,7 @@ entries:
     version: v1.0.10
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.831076553Z"
+    created: "2026-12-02T10:22:04.111750945Z"
     description: A Helm chart for Kubernetes
     digest: 4cb3aa722b6a6d50caa2a6b9227999d44190e676f8bed60c062f15beb5f6805e
     name: psc-autoscaler
@@ -4427,7 +4449,7 @@ entries:
     version: v1.0.9
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.821471413Z"
+    created: "2026-12-02T10:22:04.101977048Z"
     description: A Helm chart for Kubernetes
     digest: fe437fc6e1649109d809a2b69a0078aa0e0cbbc74cfba09d620bc94c662c3000
     name: psc-autoscaler
@@ -4437,7 +4459,7 @@ entries:
     version: v1.0.8
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.801091434Z"
+    created: "2026-12-02T10:22:04.082543273Z"
     description: A Helm chart for Kubernetes
     digest: d69371536fc1b656add8dd97d2d6e2a0265028bac6db710e79cbfb1a15cbb29c
     name: psc-autoscaler
@@ -4447,7 +4469,7 @@ entries:
     version: v1.0.7
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.778649884Z"
+    created: "2026-12-02T10:22:04.06445455Z"
     description: A Helm chart for Kubernetes
     digest: 2559f64ce6970220acbfe310e81292c84b6b52ba4624dca807d7f24874efea67
     name: psc-autoscaler
@@ -4457,7 +4479,7 @@ entries:
     version: v1.0.6
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.763412138Z"
+    created: "2026-12-02T10:22:04.048648685Z"
     description: A Helm chart for Kubernetes
     digest: e9317d4de584fe057710835f04c8418607ac335582e6a468611d0fe9a5bf5d3b
     name: psc-autoscaler
@@ -4467,7 +4489,7 @@ entries:
     version: v1.0.5
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.749552613Z"
+    created: "2026-12-02T10:22:04.034151028Z"
     description: A Helm chart for Kubernetes
     digest: fffa319b57133902315c730dd7fdb7f5773cba5b43ea33cfcb7afb2950b7a3ce
     name: psc-autoscaler
@@ -4477,7 +4499,7 @@ entries:
     version: v1.0.4
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.738825213Z"
+    created: "2026-12-02T10:22:04.022312109Z"
     description: A Helm chart for Kubernetes
     digest: 5274950178ecb5d7631b045fb02f0a611b1eeaef82f9106f888b0970a6fc4ae3
     name: psc-autoscaler
@@ -4487,7 +4509,7 @@ entries:
     version: v1.0.3
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.726417608Z"
+    created: "2026-12-02T10:22:04.010978857Z"
     description: A Helm chart for Kubernetes
     digest: 715ed3c074a43922c1952038d013b300289e6fe240bf584291127004c236aa4d
     name: psc-autoscaler
@@ -4497,7 +4519,7 @@ entries:
     version: v1.0.2
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.716065905Z"
+    created: "2026-12-02T10:22:03.999724676Z"
     description: A Helm chart for Kubernetes
     digest: 342071f3807a580080106296de579f1d7047608db3190b521a6e75ae88fec108
     name: psc-autoscaler
@@ -4507,7 +4529,7 @@ entries:
     version: v1.0.1
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.715283414Z"
+    created: "2026-12-02T10:22:03.998104089Z"
     description: A Helm chart for Kubernetes
     digest: 66f92ae80a1adb2f0c079bf76630c20e3f89084860f0ace100d7fd2e673ea37f
     name: psc-autoscaler
@@ -4517,7 +4539,7 @@ entries:
     version: v1.0.0
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.70941735Z"
+    created: "2026-12-02T10:22:03.993306126Z"
     description: A Helm chart for Kubernetes
     digest: d9abde6918819e8708f62ed7b0ee67cbac2eea1488514a01a1e8d898f9d645dd
     name: psc-autoscaler
@@ -4527,7 +4549,7 @@ entries:
     version: v0.1.30
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.708477305Z"
+    created: "2026-12-02T10:22:03.992350899Z"
     description: A Helm chart for Kubernetes
     digest: 2919114805017387b9d4fb14c639b1c2b76c8354fa924682335a2e9ee5dcdbbe
     name: psc-autoscaler
@@ -4537,7 +4559,7 @@ entries:
     version: v0.1.29
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.707977572Z"
+    created: "2026-12-02T10:22:03.991806614Z"
     description: A Helm chart for Kubernetes
     digest: 455b391b73107275a848227f10ebbaffd8783123cd64492b639b3c41720d8acc
     name: psc-autoscaler
@@ -4547,7 +4569,7 @@ entries:
     version: v0.1.28
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.707448724Z"
+    created: "2026-12-02T10:22:03.991271167Z"
     description: A Helm chart for Kubernetes
     digest: f0f6372b0e46a7852c4d5af71ae7b6c03f702bfc8aac77e82119a110607921b7
     name: psc-autoscaler
@@ -4557,7 +4579,7 @@ entries:
     version: v0.1.27
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.706929255Z"
+    created: "2026-12-02T10:22:03.990698389Z"
     description: A Helm chart for Kubernetes
     digest: 2f2e27f028f57a93373d99a487eeb0f3594c944305060d6fc6b8157354d60f75
     name: psc-autoscaler
@@ -4567,7 +4589,7 @@ entries:
     version: v0.1.26
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.706395057Z"
+    created: "2026-12-02T10:22:03.99012503Z"
     description: A Helm chart for Kubernetes
     digest: 19f49428a7c0b745df9e9b6d67e71af2aa1727e9ecbfd96a905f4daf051b8986
     name: psc-autoscaler
@@ -4577,7 +4599,7 @@ entries:
     version: v0.1.25
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.705872261Z"
+    created: "2026-12-02T10:22:03.989538846Z"
     description: A Helm chart for Kubernetes
     digest: 199365e0bddcfc911975fa080c9732ce9a97a5599c8fb47aa51ff848c0f72d79
     name: psc-autoscaler
@@ -4587,7 +4609,7 @@ entries:
     version: v0.1.24
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.705332053Z"
+    created: "2026-12-02T10:22:03.988700438Z"
     description: A Helm chart for Kubernetes
     digest: e2d7168cca342a967a8343292f7f1c92f8569ab4c9a56b199f07911ea81f5d7b
     name: psc-autoscaler
@@ -4597,7 +4619,7 @@ entries:
     version: v0.1.23
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.704747682Z"
+    created: "2026-12-02T10:22:03.98744088Z"
     description: A Helm chart for Kubernetes
     digest: d54a53c3a2255d4fe8a6f1bd48857b5415d579a2b860aff78f32c30f52a694f3
     name: psc-autoscaler
@@ -4607,7 +4629,7 @@ entries:
     version: v0.1.22
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.704265221Z"
+    created: "2026-12-02T10:22:03.986412244Z"
     description: A Helm chart for Kubernetes
     digest: 62aeb363a8f600150f994446d9929f3f84597aadf0bf72ca86da3877234f1203
     name: psc-autoscaler
@@ -4617,7 +4639,7 @@ entries:
     version: v0.1.21
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.703340226Z"
+    created: "2026-12-02T10:22:03.985207925Z"
     description: A Helm chart for Kubernetes
     digest: 7ab7a1a41f076ae712c8ecb167aefdced94d075b0d747c3bdec9ef6b2cd3339d
     name: psc-autoscaler
@@ -4627,7 +4649,7 @@ entries:
     version: v0.1.20
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.701505952Z"
+    created: "2026-12-02T10:22:03.984326206Z"
     description: A Helm chart for Kubernetes
     digest: 3bcc22de1102da09469c2be59f543c2ad0b1a93b30b19f1ede3f3583314858ea
     name: psc-autoscaler
@@ -4637,7 +4659,7 @@ entries:
     version: v0.1.19
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.700502496Z"
+    created: "2026-12-02T10:22:03.983844579Z"
     description: A Helm chart for Kubernetes
     digest: 953133fa56857b762c2f3f464c1a06d6b0fc92a7a1378ab84080455396b70acc
     name: psc-autoscaler
@@ -4647,7 +4669,7 @@ entries:
     version: v0.1.18
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.699826033Z"
+    created: "2026-12-02T10:22:03.983417255Z"
     description: A Helm chart for Kubernetes
     digest: 6493274c8a9f7a9e8a1eff3fc4e6677c21a6a0ec3e2841ec469ff9a06c4a0979
     name: psc-autoscaler
@@ -4657,7 +4679,7 @@ entries:
     version: v0.1.17
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.699419384Z"
+    created: "2026-12-02T10:22:03.983001633Z"
     description: A Helm chart for Kubernetes
     digest: e06242741ee9b791cca2f0b03504c8ae670797a0be857b33e82b06c6e115c69c
     name: psc-autoscaler
@@ -4667,7 +4689,7 @@ entries:
     version: v0.1.16
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.699005671Z"
+    created: "2026-12-02T10:22:03.982560673Z"
     description: A Helm chart for Kubernetes
     digest: 578cf30b07a1ca6f9597025d21cafa1b0c7f9ea2ea18c989a6e24761a81f90b9
     name: psc-autoscaler
@@ -4677,7 +4699,7 @@ entries:
     version: v0.1.15
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.698598672Z"
+    created: "2026-12-02T10:22:03.98214975Z"
     description: A Helm chart for Kubernetes
     digest: dac29e567fe4dac48795df45bcc7e5ea578e35ea46a6709dda366a59bc16fbcf
     name: psc-autoscaler
@@ -4687,7 +4709,7 @@ entries:
     version: v0.1.14
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.698209996Z"
+    created: "2026-12-02T10:22:03.981702608Z"
     description: A Helm chart for Kubernetes
     digest: 7499dadf2bc5c98629bbaf7ba336f6e9d82b1ccb13892e093298fbe15dcb3e3b
     name: psc-autoscaler
@@ -4697,7 +4719,7 @@ entries:
     version: v0.1.13
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.697797306Z"
+    created: "2026-12-02T10:22:03.981242512Z"
     description: A Helm chart for Kubernetes
     digest: 1f1f95e06345feec5b57292a2a2f940c96e1dff3026f475c720c3a779d48acb8
     name: psc-autoscaler
@@ -4707,7 +4729,7 @@ entries:
     version: v0.1.12
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.697405965Z"
+    created: "2026-12-02T10:22:03.980798607Z"
     description: A Helm chart for Kubernetes
     digest: 0d973811f7f8e65f5a9a9706f3d5ca9660bad84176640cc995881f389ecfc060
     name: psc-autoscaler
@@ -4717,7 +4739,7 @@ entries:
     version: v0.1.11
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.69698529Z"
+    created: "2026-12-02T10:22:03.98039132Z"
     description: A Helm chart for Kubernetes
     digest: fe16c6a97c183a237bcd868c47990c53cf42b63c1f71c54bb623c1494fedaa69
     name: psc-autoscaler
@@ -4727,7 +4749,7 @@ entries:
     version: v0.1.10
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.714482108Z"
+    created: "2026-12-02T10:22:03.996406083Z"
     description: A Helm chart for Kubernetes
     digest: d8f76e0df35b31bbe2f86c5b2c5a10352b3534830f1dcda56df3297a52b3ada9
     name: psc-autoscaler
@@ -4737,7 +4759,7 @@ entries:
     version: v0.1.9
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.713282365Z"
+    created: "2026-12-02T10:22:03.995421197Z"
     description: A Helm chart for Kubernetes
     digest: f3692d84b193ea0ec7f54d2ad57d1336667de8e70f5d15233dc94741e0b5013b
     name: psc-autoscaler
@@ -4747,7 +4769,7 @@ entries:
     version: v0.1.8
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.712298619Z"
+    created: "2026-12-02T10:22:03.995006737Z"
     description: A Helm chart for Kubernetes
     digest: b7dc285917d83b91f57e05018a69dadfd86b259002a16a078b0a9bb13f6b14b2
     name: psc-autoscaler
@@ -4757,7 +4779,7 @@ entries:
     version: v0.1.7
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.711400913Z"
+    created: "2026-12-02T10:22:03.994569053Z"
     description: A Helm chart for Kubernetes
     digest: 0944c414bc3da5db8a1ce8c4ced1dba6abc1efb7f09670faea67fd63bb0e237e
     name: psc-autoscaler
@@ -4767,7 +4789,7 @@ entries:
     version: v0.1.6
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.71025823Z"
+    created: "2026-12-02T10:22:03.994149854Z"
     description: A Helm chart for Kubernetes
     digest: c08fd6c4edcadc32ad91d806d17441b2e5d1054800bdd434a633f929e0c6a58b
     name: psc-autoscaler
@@ -4777,7 +4799,7 @@ entries:
     version: v0.1.5
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.709810454Z"
+    created: "2026-12-02T10:22:03.993707793Z"
     description: A Helm chart for Kubernetes
     digest: c3cc49bdc58d7af30319432eb3ffc65a08b2a694765afa4af3bfea6845a71f90
     name: psc-autoscaler
@@ -4787,7 +4809,7 @@ entries:
     version: v0.1.4
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.708904572Z"
+    created: "2026-12-02T10:22:03.99276606Z"
     description: A Helm chart for Kubernetes
     digest: 5d628be2446876ea5a071078fb4297fe6936ee212595f8d938269760550971db
     name: psc-autoscaler
@@ -4797,7 +4819,7 @@ entries:
     version: v0.1.3
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.702395022Z"
+    created: "2026-12-02T10:22:03.984728553Z"
     description: A Helm chart for Kubernetes
     digest: ecff71d6d2f4b647f4f411ec0192ece4ac68578379015b3ac0adb79ea112a11d
     name: psc-autoscaler
@@ -4807,7 +4829,7 @@ entries:
     version: v0.1.2
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.696565997Z"
+    created: "2026-12-02T10:22:03.979970979Z"
     description: A Helm chart for Kubernetes
     digest: 38968698f74c40159d1c69fcb01db1ec91fc9a440f03024e2e6fb7d6412656b5
     name: psc-autoscaler
@@ -4817,7 +4839,7 @@ entries:
     version: v0.1.1
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.696178734Z"
+    created: "2026-12-02T10:22:03.9794508Z"
     description: A Helm chart for Kubernetes
     digest: 60b6f2ee8a23a3a522e34213af72a40ee915d3287b18fcc9ac07c5e1405cb62b
     name: psc-autoscaler
@@ -4827,7 +4849,7 @@ entries:
     version: v0.1.0
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.692823041Z"
+    created: "2026-12-02T10:22:03.974557701Z"
     description: A Helm chart for Kubernetes
     digest: 6718de6e5fe9673cd2ea7a14839965fdecd2af7213ba7718ea06d3955ed48ace
     name: psc-autoscaler
@@ -4837,7 +4859,7 @@ entries:
     version: v0.0.14
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.6919762Z"
+    created: "2026-12-02T10:22:03.974163039Z"
     description: A Helm chart for Kubernetes
     digest: 01fb78429184cb5e54d213782737b32154952c67e2418228e2489871eadf3d4f
     name: psc-autoscaler
@@ -4847,7 +4869,7 @@ entries:
     version: v0.0.13
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.691094414Z"
+    created: "2026-12-02T10:22:03.973672676Z"
     description: A Helm chart for Kubernetes
     digest: 7fb8245d50459a76b155a0487b18faf2d610e0dd4d8ba5c79efddfe52bcc1647
     name: psc-autoscaler
@@ -4857,7 +4879,7 @@ entries:
     version: v0.0.12
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.690313095Z"
+    created: "2026-12-02T10:22:03.973292761Z"
     description: A Helm chart for Kubernetes
     digest: f96a57b374c799ab4ea267a6248548e9e912066b77f29af24b615f32b9eb24e8
     name: psc-autoscaler
@@ -4867,7 +4889,7 @@ entries:
     version: v0.0.11
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.689936392Z"
+    created: "2026-12-02T10:22:03.972886837Z"
     description: A Helm chart for Kubernetes
     digest: 247b602675078db3cfcbf84ec50d12b2c39fcdbe25d3df47c9328bf00f2f4044
     name: psc-autoscaler
@@ -4877,7 +4899,7 @@ entries:
     version: v0.0.10
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.695752348Z"
+    created: "2026-12-02T10:22:03.97891909Z"
     description: A Helm chart for Kubernetes
     digest: 50ef4de8db1b4b37922231494b11e62d84f9880fe5042b90faf1129bb93ff1db
     name: psc-autoscaler
@@ -4887,7 +4909,7 @@ entries:
     version: v0.0.9
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.695371777Z"
+    created: "2026-12-02T10:22:03.977652628Z"
     description: A Helm chart for Kubernetes
     digest: cee0f64a217798651b1a9e2ba9fdd26f004f55c6d06ed4975869457f56875199
     name: psc-autoscaler
@@ -4897,7 +4919,7 @@ entries:
     version: v0.0.8
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.694967563Z"
+    created: "2026-12-02T10:22:03.976763435Z"
     description: A Helm chart for Kubernetes
     digest: c52cac3a3f329ead0530ab581cb45c19f8fc91f4bbb087b7fb85a16af1cb232c
     name: psc-autoscaler
@@ -4907,7 +4929,7 @@ entries:
     version: v0.0.7
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.694483028Z"
+    created: "2026-12-02T10:22:03.975877668Z"
     description: A Helm chart for Kubernetes
     digest: 15ff19160d7d152bc615386dc560d6539f37f895469e1c5a7159e7ef424166df
     name: psc-autoscaler
@@ -4917,7 +4939,7 @@ entries:
     version: v0.0.6
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-02T10:20:18.693693787Z"
+    created: "2026-12-02T10:22:03.974997429Z"
     description: A Helm chart for Kubernetes
     digest: ba7529b1be84c616181e07606820de22023a989aa90533b6d70648378575b07a
     name: psc-autoscaler
@@ -4928,7 +4950,7 @@ entries:
   psc-prom-exporter:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.84796882Z"
+    created: "2026-12-02T10:22:04.127386783Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 360eb151a1accb2cc3d1270f479129e8ac88c5ad817b7029249bc72a4a767486
     name: psc-prom-exporter
@@ -4938,7 +4960,7 @@ entries:
     version: v0.3.14
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.845775738Z"
+    created: "2026-12-02T10:22:04.125979842Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 225c1168a28220ff5ff250a952aeff7f45b2b711163eceb5ac45ab9245fa0944
     name: psc-prom-exporter
@@ -4948,7 +4970,7 @@ entries:
     version: v0.3.13
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.844939015Z"
+    created: "2026-12-02T10:22:04.125072174Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 0bb6e274b1594c483a6b07a9632256f2a04413acd06ed2ce64fbf1469797659b
     name: psc-prom-exporter
@@ -4958,7 +4980,7 @@ entries:
     version: v0.3.12
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.843592912Z"
+    created: "2026-12-02T10:22:04.124240278Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 3adfc385086bfa4c6c1dd5608626f733bb38511d46dede3b5736c70130868013
     name: psc-prom-exporter
@@ -4968,7 +4990,7 @@ entries:
     version: v0.3.11
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.842714622Z"
+    created: "2026-12-02T10:22:04.123397582Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 398f4321c895156f658ebd2d907cd340c8200d4b1720d96dc4ef57b2da886fb1
     name: psc-prom-exporter
@@ -4978,7 +5000,7 @@ entries:
     version: v0.3.10
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.85592298Z"
+    created: "2026-12-02T10:22:04.136457895Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 10d13d3eb0d4685d8879df0102f4818bdf8255713ee45d4129dd542f60b27cb7
     name: psc-prom-exporter
@@ -4988,7 +5010,7 @@ entries:
     version: v0.3.9
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.855098971Z"
+    created: "2026-12-02T10:22:04.135638783Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 7abeed1884ddb1c51a4bc9b545d06795c34079a99381468933825cb1a3b2501a
     name: psc-prom-exporter
@@ -4998,7 +5020,7 @@ entries:
     version: v0.3.8
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.85426801Z"
+    created: "2026-12-02T10:22:04.13481873Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 68b78828a582c3f5294809f9a1bee33a2479473c9dd995a060ce6d512d95287d
     name: psc-prom-exporter
@@ -5008,7 +5030,7 @@ entries:
     version: v0.3.7
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.85346446Z"
+    created: "2026-12-02T10:22:04.134019415Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 830e8a1ccfcc9d7a5b1738c3915e8e173a8bf3fae24e5f926aabb4a7bd82af70
     name: psc-prom-exporter
@@ -5018,7 +5040,7 @@ entries:
     version: v0.3.6
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.852652574Z"
+    created: "2026-12-02T10:22:04.133175727Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: ef268a64bc5eed30b6fd31238080961035f6d898c2b901da6c8929cb4ef30b09
     name: psc-prom-exporter
@@ -5028,7 +5050,7 @@ entries:
     version: v0.3.5
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.851759657Z"
+    created: "2026-12-02T10:22:04.13227371Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 0ee4f035cbdbdc27f99784ea9c8fbf3fe3b9d562109b0cf0b394c42456b9cf46
     name: psc-prom-exporter
@@ -5038,7 +5060,7 @@ entries:
     version: v0.3.4
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.850949825Z"
+    created: "2026-12-02T10:22:04.131378866Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 3e5068beff2e0f2f6d709a88802b318575fba38ae0abb67c9a26c5fabed3954f
     name: psc-prom-exporter
@@ -5048,7 +5070,7 @@ entries:
     version: v0.3.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.849996064Z"
+    created: "2026-12-02T10:22:04.129278901Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 3ef4874ea992bfd9683eaa0db9ab2091dcd48e5e0c3ec2c471843cabafef8626
     name: psc-prom-exporter
@@ -5058,7 +5080,7 @@ entries:
     version: v0.3.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.841883581Z"
+    created: "2026-12-02T10:22:04.122553494Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 4921e3decfe363f43b4f26799725dbf41602acb37d6af22dcb150548272a1232
     name: psc-prom-exporter
@@ -5068,7 +5090,7 @@ entries:
     version: v0.3.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.841085812Z"
+    created: "2026-12-02T10:22:04.121732128Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: fe7d8c584d4bbd5b8fe65300ebd57e5e80d53fc91ba2bd0108e4cd19f6b9c53a
     name: psc-prom-exporter
@@ -5078,7 +5100,7 @@ entries:
     version: v0.2.5
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.840269397Z"
+    created: "2026-12-02T10:22:04.120872801Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: d86afe2abba663a1e06758a288c8d93043632f35db03fc712551a22da7d04b4f
     name: psc-prom-exporter
@@ -5088,7 +5110,7 @@ entries:
     version: v0.2.4
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.839395737Z"
+    created: "2026-12-02T10:22:04.120036216Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 2c7f9d461e1a28e9592d56b0bf9850cade7726cc3bcad42f41484164a4eac9bd
     name: psc-prom-exporter
@@ -5098,7 +5120,7 @@ entries:
     version: v0.2.3
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.838271908Z"
+    created: "2026-12-02T10:22:04.11825688Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 5da81ffb5bac4fbf9113670bc5293456db354c78820cc791168faad2af2fe69b
     name: psc-prom-exporter
@@ -5108,7 +5130,7 @@ entries:
     version: v0.2.2
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.836325184Z"
+    created: "2026-12-02T10:22:04.116341415Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: beec64edeca0fd3b750deaec86e1f71dcd647da340adbeb50e3147d425ebe07a
     name: psc-prom-exporter
@@ -5118,7 +5140,7 @@ entries:
     version: v0.2.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.834319597Z"
+    created: "2026-12-02T10:22:04.115084299Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 85d1dec2e4bf5863112f501fd63abbf06542d5a198b334f471959184cb2f1628
     name: psc-prom-exporter
@@ -5128,7 +5150,7 @@ entries:
     version: v0.2.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.83350137Z"
+    created: "2026-12-02T10:22:04.114254257Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: daa4cbb23411d13c361b11a302b1e684214f0dfc5ff83a5da83431cc105720a7
     name: psc-prom-exporter
@@ -5138,7 +5160,7 @@ entries:
     version: v0.1.1
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.832673043Z"
+    created: "2026-12-02T10:22:04.11341654Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: cf85aa5d2dd7a7301f8f6d1a8e9195917fda8a07024a65641394bce8447762a2
     name: psc-prom-exporter
@@ -5148,7 +5170,7 @@ entries:
     version: v0.1.0
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-02T10:20:18.831805423Z"
+    created: "2026-12-02T10:22:04.112528719Z"
     description: PerfectScale Prometheus/DataDog Metrics Exporter
     digest: 03f92ffe25bf10d648728cdd21e8e40f8abd531f86bbdd21f70579be642fec53
     name: psc-prom-exporter
@@ -5156,4 +5178,4 @@ entries:
     urls:
     - psc-prom-exporter-v0.0.1-alpha1.tgz
     version: v0.0.1-alpha1
-generated: "2026-12-02T10:20:18.008570146Z"
+generated: "2026-12-02T10:22:03.284216262Z"
