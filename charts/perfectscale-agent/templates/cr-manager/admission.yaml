@@ -97,6 +97,7 @@ webhooks:
     sideEffects: None
     timeoutSeconds: {{ .Values.crManager.admission.timeout | default 15 }}
     failurePolicy: {{ .Values.crManager.admission.failurePolicy | default "Fail" }}
+  {{- if ne (dig "recommendationsConfig" "enabled" true .Values.crManager.admission) false }}
   - name: recommendationsconfig.perfectscale.io
     rules:
       - apiGroups: ["perfectscale.io"]
@@ -128,4 +129,5 @@ webhooks:
     sideEffects: None
     timeoutSeconds: {{ .Values.crManager.admission.timeout | default 15 }}
     failurePolicy: {{ .Values.crManager.admission.failurePolicy | default "Fail" }}
+  {{- end }}
 {{- end }}

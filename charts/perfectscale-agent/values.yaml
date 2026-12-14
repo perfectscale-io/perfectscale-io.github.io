@@ -3,7 +3,7 @@ revisionHistoryLimit: 10
 image:
   repository: public.ecr.aws/perfectscale-io/psc-exporter
   pullPolicy: Always
-  tag: "v1.1.47"
+  tag: "v1.1.48"
 # Notes generation override web portal
 webAppUrl: "http://app.perfectscale.io/"
 settings:
@@ -194,6 +194,9 @@ crManager:
     # Timeout for webhook
     timeout: 15
     failurePolicy: "Fail"
+    # Validating webhook for Cluster/Namespace/WorkloadRecommendationsConfig CRs (cluster-wide); false removes only this webhook.
+    recommendationsConfig:
+      enabled: true
     # Annotations to add to the admission webhook
     annotations: {}
     # Static certificates configuration
