@@ -547,6 +547,8 @@ spec:
                                       type: string
                                     injected:
                                       type: boolean
+                                    kind:
+                                      type: string
                 target:
                   type: object
                   x-kubernetes-preserve-unknown-fields: true
@@ -1016,6 +1018,8 @@ spec:
                                       type: string
                                     injected:
                                       type: boolean
+                                    kind:
+                                      type: string
                 confirmed:
                   type: object
                   x-kubernetes-preserve-unknown-fields: true

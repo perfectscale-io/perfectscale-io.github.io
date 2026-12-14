@@ -191,6 +191,18 @@ spec:
                                   properties:
                                     enabled:
                                       type: boolean
+                                instanceGenerations:
+                                  type: object
+                                  x-kubernetes-preserve-unknown-fields: true
+                                  properties:
+                                    enabled:
+                                      type: boolean
+                                instanceTypes:
+                                  type: object
+                                  x-kubernetes-preserve-unknown-fields: true
+                                  properties:
+                                    enabled:
+                                      type: boolean
                                 terminationGracePeriod:
                                   type: object
                                   x-kubernetes-preserve-unknown-fields: true

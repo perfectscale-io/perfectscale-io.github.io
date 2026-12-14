@@ -6,7 +6,7 @@ revisionHistoryLimit: 10
 image:
   repository: public.ecr.aws/perfectscale-io/psc-autoscaler
   pullPolicy: Always
-  tag: "v1.0.83"
+  tag: "v1.0.84"
 settings:
   port: 8443
   env: "prod"
@@ -30,6 +30,10 @@ settings:
   splitChurnTrackerWindow: "3h" # window the pod restarts on runtime resources of a workload are counted in
   splitChurnTrackerMinRuntimeRestarts: 3 # fewest restarts that disable split mode for churn; half the replicas when more
   splitChurnTrackerMinSpan: "60m" # how far apart the first and the last restart must be
+  # in-place fallback for injected sidecars: a sidecar that the webhook missed is resized in place
+  sidecarResizeWorkers: 1 # workers of the sidecar resize queue
+  sidecarResizeBackoffBase: "1m" # delay before the first retry of a sidecar resize; each next retry doubles it
+  sidecarResizeBackoffMax: "30m" # maximum delay between the retries of a sidecar resize
   # drift conflict, for every webhook that reverts writes to automation-owned fields: serve records the reverted
   # writes, sync reports this many of an object within the window as a conflict with another writer, at most once per window
   driftConflictThreshold: 5
