@@ -81,6 +81,8 @@ spec:
                       type: integer
                     initPhaseDurationSource:
                       type: string
+                    initPhaseAnchor:
+                      type: string
                 replicas:
                   type: integer
             status:
