@@ -15,9 +15,11 @@
 # - memoryPolicy: Memory-specific policy override (overrides workloadPolicy for memory)
 # - customTimeWindowDays: Number of days of historical data to use for recommendations
 # - memoryRequestEqualsLimit: When true, memory request will be set equal to the limit
-# - initPhaseDurationMinutes: Init phase duration in minutes for split init/runtime recommendations
-#   (workload > namespace > cluster; min 1). Keep it at 3 or more:
-#   fewer data points make init recommendations noisier.
+# - initPhaseDurationMinutes: Init phase duration in minutes for split init/runtime recommendations,
+#   counted from the pod's Ready (PodReady); from the container start for workloads with a
+#   memory-Utilization HPA and when kube-state-metrics has no readiness metric. Default 3; with a
+#   Utilization HPA at most the HPA scale-down window - 60 s (workload > namespace > cluster; min 1).
+#   Keep it at 3 or more: fewer data points make init recommendations noisier.
 #
 apiVersion: perfectscale.io/v1
 kind: ClusterRecommendationsConfig
@@ -40,5 +42,5 @@ spec:
     # Ensure memory request equals limit for stability
     memoryRequestEqualsLimit: false
 
-    # Init phase duration in minutes for split init/runtime recommendations
+    # Init phase duration in minutes for split init/runtime recommendations, counted from the pod's Ready
     initPhaseDurationMinutes: 10

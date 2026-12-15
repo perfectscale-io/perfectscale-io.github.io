@@ -25,7 +25,10 @@ metadata:
       - memoryPolicy: Memory-specific optimization policy override
       - customTimeWindowDays: Number of days of historical data to use for recommendations
       - memoryRequestEqualsLimit: Whether memory request should equal limit
-      - initPhaseDurationMinutes: Init phase duration in minutes for split init/runtime recommendations (min 1)
+      - initPhaseDurationMinutes: Init phase duration in minutes for split init/runtime recommendations, counted
+        from the pod's Ready (PodReady); from the container start for workloads with a memory-Utilization HPA
+        and when kube-state-metrics has no readiness metric. Default 3; with a Utilization HPA at most the HPA
+        scale-down window - 60 s (workload > namespace > cluster; min 1)
 
       EXAMPLES:
       See helm/examples/ directory for configuration examples
