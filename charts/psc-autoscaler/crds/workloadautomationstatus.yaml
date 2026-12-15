@@ -338,6 +338,8 @@ spec:
                                 type: string
                               revisionHash:
                                 type: string
+                              initContainersRevision:
+                                type: string
                               replicas:
                                 type: integer
                               waste:
@@ -713,6 +715,8 @@ spec:
                               revision:
                                 type: string
                               revisionHash:
+                                type: string
+                              initContainersRevision:
                                 type: string
                               replicas:
                                 type: integer
