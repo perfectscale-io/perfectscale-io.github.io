@@ -81,7 +81,7 @@ webhooks:
     sideEffects: None
     timeoutSeconds: {{ (.Values.admission).timeout | default 15 }}
     failurePolicy: {{ (.Values.admission).failurePolicy | default "Ignore" }}
-    reinvocationPolicy: IfNeeded
+    reinvocationPolicy: {{ (.Values.admission).reinvocationPolicy | default "IfNeeded" }}
   {{- if .Values.karpenterAutomation.enabled }}
   - name: nodepools.perfectscale.io
     rules:
