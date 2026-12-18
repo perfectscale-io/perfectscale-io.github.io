@@ -163,3 +163,25 @@ has permission to act on exactly the lease it will use.
 {{- $base -}}
 {{- end -}}
 {{- end }}
+
+{{- /*
+"true" when the DCGM exporter scraping is on. Default: on.
+dig keeps an explicit false; "| default true" changes false to true.
+*/ -}}
+{{- define "helm.dcgmExporterEnabled" -}}
+{{- dig "dcgm" "exporterEnabled" true .Values.settings -}}
+{{- end }}
+
+{{- /*
+"true" when a scraper reads pod metrics through the kube-apiserver pod proxy:
+DCGM exporter, Windows exporter, or coroot-node-agent in proxy or auto mode.
+Controls the pods/proxy permission in the ClusterRole.
+*/ -}}
+{{- define "helm.podsProxyNeeded" -}}
+{{- $isDcgm := eq (include "helm.dcgmExporterEnabled" . | trim) "true" -}}
+{{- $isWindows := .Values.settings.windowsExporterEnabled | default false -}}
+{{- $isCoroot := dig "corootNodeAgent" "enabled" false .Values.settings -}}
+{{- $corootAccess := dig "corootNodeAgent" "accessType" "direct" .Values.settings | default "direct" -}}
+{{- $isCorootProxy := and $isCoroot (has $corootAccess (list "proxy" "auto")) -}}
+{{- or $isDcgm $isWindows $isCorootProxy -}}
+{{- end }}

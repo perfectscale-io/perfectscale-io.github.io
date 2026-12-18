@@ -13,7 +13,9 @@ rules:
       - ""
     resources:
       - pods
+      {{- if eq (include "helm.podsProxyNeeded" . | trim) "true" }}
       - pods/proxy
+      {{- end }}
       - nodes
       {{- if ne (.Values.settings.cAdvisorScrapingMode | default "auto") "direct" }}
       - nodes/proxy
@@ -75,16 +77,6 @@ rules:
       - get
       - list
       - watch
-  - apiGroups:
-      - "coordination.k8s.io"
-    resources:
-      - leases
-    verbs:
-      - create
-      - get
-      - list
-      - watch
-      - update
   - apiGroups:
       - "metrics.k8s.io"
     resources:

@@ -204,9 +204,9 @@ spec:
           - name: WINDOWS_EXPORTER_ENABLED
             value: "{{ .Values.settings.windowsExporterEnabled | default false }}"
           {{- end }}
-          {{- if .Values.settings.dcgm.exporterEnabled | default true }}
+          {{- if eq (include "helm.dcgmExporterEnabled" . | trim) "true" }}
           - name: DCGM_EXPORTER_ENABLED
-            value: "{{ .Values.settings.dcgm.exporterEnabled | default true }}"
+            value: "true"
           - name: DCGM_EXPORTER_NAMESPACE
             value: "{{ .Values.settings.dcgm.exporterNamespace | default "" }}"
           - name: DCGM_EXPORTER_LABEL_SELECTOR

@@ -53,9 +53,19 @@ metadata:
     "helm.sh/hook-weight": "-10"
     "helm.sh/hook-delete-policy": before-hook-creation,hook-succeeded,hook-failed
 rules:
+  # The Job only server-side applies the CRDs from crds/.
+  # Server-side apply needs "create" for a CRD that does not exist yet.
+  # RBAC cannot limit "create" by name.
   - apiGroups: ["apiextensions.k8s.io"]
     resources: ["customresourcedefinitions"]
-    verbs: ["create", "get", "list", "patch", "update", "watch"]
+    verbs: ["create"]
+  - apiGroups: ["apiextensions.k8s.io"]
+    resources: ["customresourcedefinitions"]
+    resourceNames:
+      {{- range $path, $_ := .Files.Glob "crds/*" }}
+      - {{ (fromYaml ($.Files.Get $path)).metadata.name | quote }}
+      {{- end }}
+    verbs: ["patch"]
 ---
 # ---------- ClusterRoleBinding ----------
 apiVersion: rbac.authorization.k8s.io/v1
