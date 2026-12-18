@@ -137,6 +137,14 @@ spec:
                       format: date-time
                     disabledCount:
                       type: integer
+                recommendationKeyVersion:
+                  description: >-
+                    How the recommendation keys are calculated. v1 (or no field) hashes the container resources.
+                    v2 also hashes the container names. The autoscaler writes only v2. For v1 it removes the field.
+                  type: string
+                  enum:
+                    - v1
+                    - v2
                 fastOOM:
                   type: object
                   x-kubernetes-preserve-unknown-fields: true
