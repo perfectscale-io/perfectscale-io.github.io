@@ -81,6 +81,10 @@ rules:
   - apiGroups: [ "" ]
     resources: [ "resourcequotas" ]
     verbs: [ "get", "list", "watch" ]
+  # the webhook applies the LimitRange defaults in the template check of regular init containers.
+  - apiGroups: [ "" ]
+    resources: [ "limitranges" ]
+    verbs: [ "get", "list", "watch" ]
   - apiGroups: [ "autoscaling" ]
     resources: [ "horizontalpodautoscalers" ]
     verbs: [ "get", "list", "watch" ]
