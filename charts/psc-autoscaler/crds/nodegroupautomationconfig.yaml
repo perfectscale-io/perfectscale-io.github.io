@@ -230,8 +230,8 @@ spec:
                               type: array
                               description: >-
                                 Merged with the top-level operational.labelSelectors (a union across cluster and
-                                group). Gates binpacking for a node group with no CR of its own: cluster-level
-                                automationMode=Enabled alone is not enough if the group's labels are rejected.
+                                group). Gates binpacking for a node group whose own CR does not set binpacking.operational.automationMode:
+                                cluster-level automationMode=Enabled alone is not enough if the group's labels are rejected.
                               items:
                                 type: object
                                 x-kubernetes-preserve-unknown-fields: true

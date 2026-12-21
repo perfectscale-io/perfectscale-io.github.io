@@ -96,4 +96,10 @@ rules:
     resources: [ "scaledobjects" ]
     verbs: [ "get", "list", "watch", "patch", "update" ]
   {{- end }}
+  {{- if .Values.smartHeadroom.enabled }}
+  # smart headroom reads node CPU pressure (PSI) from the kubelet Summary API through the API server node proxy.
+  - apiGroups: [ "" ]
+    resources: [ "nodes/proxy" ]
+    verbs: [ "get" ]
+  {{- end }}
 {{ end }}

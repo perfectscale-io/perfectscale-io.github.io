@@ -6,7 +6,7 @@ revisionHistoryLimit: 10
 image:
   repository: public.ecr.aws/perfectscale-io/psc-autoscaler
   pullPolicy: Always
-  tag: "v1.0.89"
+  tag: "v1.0.90"
 settings:
   port: 8443
   env: "prod"
@@ -235,6 +235,9 @@ karpenterAutomation:
   enabled: true
 hpaAutomation:
   enabled: true
+smartHeadroom:
+  # Grants nodes/proxy get, used to read node CPU pressure (PSI) from the kubelet Summary API.
+  enabled: false
 binpacking:
   drain:
     # Renders the drain Deployment and its RBAC (node patch, NodeClaim delete, PDB/PV/PVC list
