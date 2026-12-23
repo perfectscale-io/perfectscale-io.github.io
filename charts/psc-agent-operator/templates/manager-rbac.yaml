@@ -127,6 +127,8 @@ rules:
   resources:
   - nodepools
   verbs:
+  - create
+  - delete
   - get
   - list
   - patch
