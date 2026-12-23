@@ -2,7 +2,7 @@ replicaCount: 1
 image:
   repository: public.ecr.aws/perfectscale-io/psc-prom-exporter
   pullPolicy: Always
-  tag: "v0.3.17"
+  tag: "v0.4.0"
 settings:
   deployKubeStateMetrics: true
   serviceId: "psc-prom-exporter"
@@ -190,6 +190,31 @@ secret:
 service:
   type: ClusterIP
   port: 80
+## Container probes, rendered as-is. Set a probe to null to remove it.
+## Ref: https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/
+## /ready returns 503 until the first workloads load finishes. The startup probe allows
+## periodSeconds x failureThreshold (10 x 18 = 180s) for it; raise failureThreshold for very large clusters.
+startupProbe:
+  httpGet:
+    path: /ready
+    port: http
+  periodSeconds: 10
+  timeoutSeconds: 5
+  failureThreshold: 18
+livenessProbe:
+  httpGet:
+    path: /health
+    port: http
+  periodSeconds: 10
+  timeoutSeconds: 5
+  failureThreshold: 3
+readinessProbe:
+  httpGet:
+    path: /ready
+    port: http
+  periodSeconds: 10
+  timeoutSeconds: 5
+  failureThreshold: 3
 resources:
   requests:
     cpu: 200m
